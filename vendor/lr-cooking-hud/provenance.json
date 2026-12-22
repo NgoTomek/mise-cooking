@@ -1,0 +1,67 @@
+{
+  "repository": "https://github.com/levin-riegner/lr-rbm-demos",
+  "sourceDirectory": "cooking-hud",
+  "revision": "a3de062530734fa5038d233590f97f9aa3de9f0c",
+  "revisionUrl": "https://github.com/levin-riegner/lr-rbm-demos/commit/a3de062530734fa5038d233590f97f9aa3de9f0c",
+  "commitDate": "2026-07-28T08:19:55Z",
+  "retrievedDate": "2026-09-27",
+  "license": "MIT",
+  "copyright": "Copyright (c) 2026 Levin Riegner",
+  "files": [
+    {
+      "name": "README.md",
+      "upstreamPath": "cooking-hud/README.md",
+      "sourceUrl": "https://raw.githubusercontent.com/levin-riegner/lr-rbm-demos/a3de062530734fa5038d233590f97f9aa3de9f0c/cooking-hud/README.md",
+      "bytes": 5762,
+      "sha256": "fdbc9ef0d1a779d67c7e5f663dc55012919ecd8d64680a02191a9a540e60976d",
+      "gitBlobSha1": "3586f3cc792b7a5e64c4a566322778ac7d8968d0"
+    },
+    {
+      "name": "app.js",
+      "upstreamPath": "cooking-hud/app.js",
+      "sourceUrl": "https://raw.githubusercontent.com/levin-riegner/lr-rbm-demos/a3de062530734fa5038d233590f97f9aa3de9f0c/cooking-hud/app.js",
+      "bytes": 35372,
+      "sha256": "3375239f3b0906380d58bdcfc3a8c3974a1099e2192a0e0866facdd8056d0995",
+      "gitBlobSha1": "1b166bc982d301cefce82e1df60bbf58169d4dac"
+    },
+    {
+      "name": "data.js",
+      "upstreamPath": "cooking-hud/data.js",
+      "sourceUrl": "https://raw.githubusercontent.com/levin-riegner/lr-rbm-demos/a3de062530734fa5038d233590f97f9aa3de9f0c/cooking-hud/data.js",
+      "bytes": 15039,
+      "sha256": "203e1b0976bfc3d6e733a4adf59f410cc62902a767a4005bc93a764dc0d3b00a",
+      "gitBlobSha1": "7ed6d66ad41ee27583ffba1c1a2696c606e3683c"
+    },
+    {
+      "name": "index.html",
+      "upstreamPath": "cooking-hud/index.html",
+      "sourceUrl": "https://raw.githubusercontent.com/levin-riegner/lr-rbm-demos/a3de062530734fa5038d233590f97f9aa3de9f0c/cooking-hud/index.html",
+      "bytes": 8157,
+      "sha256": "ff8b34172fdd1a75ce8d4e334dec17fb19db5f6c734b4ea2fb3b85a3aec021b3",
+      "gitBlobSha1": "53e4b2286ba9b3e9a55b9b460963809787628255"
+    },
+    {
+      "name": "styles.css",
+      "upstreamPath": "cooking-hud/styles.css",
+      "sourceUrl": "https://raw.githubusercontent.com/levin-riegner/lr-rbm-demos/a3de062530734fa5038d233590f97f9aa3de9f0c/cooking-hud/styles.css",
+      "bytes": 29503,
+      "sha256": "58ed9998d8b1889f25516d6dfcda5f7331537aa05f09f70ee1f949487cf8712b",
+      "gitBlobSha1": "c5bdb3b225697af4a3dfbef2d9ddf15fe9f1061c"
+    },
+    {
+      "name": "LICENSE",
+      "upstreamPath": "LICENSE",
+      "sourceUrl": "https://raw.githubusercontent.com/levin-riegner/lr-rbm-demos/a3de062530734fa5038d233590f97f9aa3de9f0c/LICENSE",
+      "bytes": 1070,
+      "sha256": "ae9042352b6996ec9d6270ed51d5b5b58e77cece643e1cd9fe52cf4a51025f43",
+      "gitBlobSha1": "eba76773b01bb5318e9fdd9ad9b21859f84b356f"
+    }
+  ],
+  "derivedData": {
+    "path": "../../data/recipes.json",
+    "normalizer": "../../data/normalize-lr-recipes.cjs",
+    "recipeCount": 10,
+    "stepIngredientMapping": "not supplied upstream; empty arrays",
+    "imagesIncluded": false
+  }
+}

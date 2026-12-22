@@ -1,0 +1,20 @@
+/* Get ready: "Getting your videos ready" before a cook's first step (glasses).
+   Calm and centred like the idle view; fits the 600x600 display. */
+/* Only the view's two buttons are focus stops while waiting. */
+.glasses.get-ready-screen .glasses-top #choose-recipe{visibility:hidden}
+.glasses .get-ready{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;min-height:470px;gap:12px;padding:0 8px}
+.glasses .get-ready h1{font-size:32px;line-height:40px;font-weight:500;margin:0;color:#fff;max-width:520px}
+.glasses .get-ready h1:focus{outline:none}
+.glasses .get-ready-title{font-size:22px;line-height:28px;margin:0;color:#cfd3d9;max-width:520px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.glasses .get-ready-count{font-size:22px;line-height:28px;margin:8px 0 0;color:#fff;font-variant-numeric:tabular-nums}
+.glasses .get-ready-bar{width:min(440px,100%);height:10px;border-radius:5px;background:rgba(255,255,255,.18);overflow:hidden}
+.glasses .get-ready-bar span{display:block;height:100%;width:0;border-radius:inherit;background:#8bbaff;transition:width .3s linear}
+.glasses .get-ready[data-get-ready-phase="ready"] .get-ready-bar span{background:#7fdc9a}
+.glasses .get-ready-eta{font-size:20px;line-height:26px;min-height:26px;margin:0;color:#cfd3d9}
+.glasses .get-ready-line{font-size:20px;line-height:26px;margin:0;color:#cfd3d9;max-width:480px}
+.glasses .get-ready-line:empty{display:none}
+.glasses .get-ready-actions{display:flex;gap:14px;flex-wrap:wrap;justify-content:center;margin-top:10px}
+.glasses .get-ready-actions .button{min-height:56px;font-size:22px;padding:0 24px}
+@media (prefers-reduced-motion:reduce){.glasses .get-ready-bar span{transition:none}}
+.glasses .get-ready-why{font-size:19px;line-height:25px;margin:-4px 0 0;color:#aebdcc;max-width:500px}
+.glasses .get-ready-why:empty{display:none}

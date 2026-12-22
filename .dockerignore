@@ -1,0 +1,10 @@
+**
+!Dockerfile
+!requirements.lock.txt
+!*.py
+!data/
+!data/recipes.json
+!web/
+!web/**
+web/**/.DS_Store
+web/**/*.md

@@ -1,0 +1,8 @@
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+pydantic>=2.9,<3
+recipe-scrapers>=15,<16
+httpx>=0.27,<1
+pytest>=8,<10
+qrcode>=8,<9
+google-cloud-firestore>=2.29,<3

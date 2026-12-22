@@ -1,0 +1,23 @@
+/* Demo controls belong to the preview, outside the glasses display. */
+.showcase-controls{position:fixed;z-index:4;left:36px;right:36px;bottom:34px;display:grid;grid-template-columns:minmax(0,1fr) minmax(340px,.9fr);gap:32px;padding:18px 22px;border:1px solid #ffffff30;border-radius:19px;background:#142019ed;box-shadow:0 10px 45px #0003;backdrop-filter:blur(20px);color:#f7f5ec;font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+.showcase-controls[hidden]{display:none}
+.showcase-eyebrow{font-size:10px;letter-spacing:.06em;color:#cedcbd;line-height:1.5}
+.showcase-controls h2{font-family:inherit;font-size:21px;line-height:1.2;letter-spacing:-.025em;margin:5px 0 7px;font-weight:500}
+.showcase-controls p{font-size:12px;line-height:1.5;margin:0;max-width:530px;color:#d0d7ce;min-height:36px}
+.showcase-player{display:flex;flex-direction:column;justify-content:center;gap:12px}
+.showcase-position{display:flex;gap:16px;align-items:center}
+.showcase-position input{margin:0;padding:0;width:100%;accent-color:#e1e8c9;height:20px;min-width:0;cursor:pointer;background:transparent;border:0}
+#showcase-time{font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;color:#d0d7ce}
+.showcase-actions{display:flex;gap:7px;align-items:center}
+.showcase-actions button,.showcase-actions a{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;min-width:40px;padding:9px 11px;font-family:inherit;font-size:12px;line-height:1.25;font-weight:500;color:inherit;background:#ffffff12;border:1px solid #ffffff24;border-radius:23px;text-decoration:none;white-space:nowrap}
+.showcase-actions [data-action=showcase-toggle]{min-width:106px}
+.showcase-actions .showcase-try{margin-left:auto;background:#e8edda;color:#202b20;border-color:#e8edda}
+.showcase-actions button:disabled{opacity:.35;cursor:default}
+.showcase-controls :is(button,a,input):focus-visible{outline:2px solid #e8edda;outline-offset:3px}
+.showcase-active.glasses-preview .preview-caption{bottom:9px;font-size:9px}
+.showcase-active .checklist-action:disabled,.showcase-active .food-status-button:disabled,.showcase-active .cook-undo:disabled{opacity:1;cursor:default}
+.showcase-active .preview-title h1{font-size:15px}
+body.showcase-active:not(.glasses-preview){padding-bottom:205px}
+body.showcase-active:not(.glasses-preview) .showcase-controls{left:12px;right:12px;bottom:12px;grid-template-columns:1fr;gap:12px;padding:14px;max-width:576px;margin:auto}
+@media(max-width:850px){.showcase-controls{left:22px;right:22px;gap:18px;grid-template-columns:minmax(0,1fr) minmax(310px,1fr);padding:16px}.showcase-controls h2{font-size:18px}.showcase-controls p{font-size:11px}.showcase-actions{gap:5px}.showcase-actions button,.showcase-actions a{padding:8px;font-size:11px}}
+@media(max-width:699px){.showcase-controls{left:16px;right:16px;bottom:30px;grid-template-columns:1fr;gap:12px;padding:14px 16px;border-radius:16px}.showcase-controls h2{font-size:18px;margin:3px 0 5px}.showcase-controls p{font-size:11px;min-height:0}.showcase-eyebrow{font-size:9px}.showcase-actions{gap:5px}.showcase-player{gap:7px}.showcase-actions [data-action=showcase-toggle]{min-width:94px}.showcase-actions button,.showcase-actions a{font-size:10px;min-width:34px}.showcase-actions .showcase-try{padding-inline:10px}}

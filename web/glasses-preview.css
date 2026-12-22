@@ -1,0 +1,99 @@
+/* Preview surrounds the real HUD. Device mode retains its native black output. */
+.preview-scene { display: none; }
+.hud-surface { background: #000; }
+
+html.glasses-preview,
+html.glasses-preview body.glasses {
+  width: 100%; height: 100%; min-height: 100%; max-width: none;
+  margin: 0; overflow: hidden; background: #171d19;
+}
+.glasses-preview .preview-scene {
+  display: block; position: fixed; inset: 0; pointer-events: none;
+  background-color: #7a8070;
+  background-image: linear-gradient(180deg, #10161070 0%, #10161000 32%, #10161000 65%, #10161088 100%), url('/assets/kitchen-preview.png');
+  background-position: center; background-size: cover; background-repeat: no-repeat;
+  transition: filter 350ms ease;
+}
+.glasses-preview[data-preview-lighting="evening"] .preview-scene {
+  filter: brightness(.48) saturate(.72);
+}
+.glasses-preview .preview-chrome {
+  position: fixed; z-index: 3; top: 27px; left: 36px; right: 36px;
+  display: flex; align-items: center; justify-content: space-between; gap: 24px;
+  font: 400 13px/1.4 -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  color: #fff; text-shadow: 0 1px 15px #0004;
+}
+.glasses-preview .preview-title { display: flex; align-items: center; gap: 21px; }
+.glasses-preview .preview-wordmark {
+  font: italic 42px/1 Georgia, 'Times New Roman', serif; letter-spacing: -.065em;
+}
+.glasses-preview .preview-title h1 {
+  margin: 0 0 3px; font: 500 15px/1.4 -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  letter-spacing: -.01em;
+}
+.glasses-preview .preview-title p { margin: 0; font-size: 11px; letter-spacing: .02em; color: #ffffffe0; }
+.glasses-preview .preview-navigation { display: flex; gap: 22px; align-items: center; }
+.glasses-preview .preview-navigation a {
+  font-size: 12px; text-decoration: none; text-underline-offset: 5px; white-space: nowrap;
+  display: inline-flex; align-items: center; min-height: 40px;
+}
+.glasses-preview .preview-navigation a:hover { text-decoration: underline; }
+.glasses-preview .preview-lighting {
+  display: flex; gap: 2px; padding: 3px; border: 1px solid #ffffff65; border-radius: 25px;
+  background: #18201826;
+}
+.glasses-preview .preview-light-button {
+  min-height: 32px; padding: 6px 13px; border: 0; border-radius: 19px;
+  color: #fff; background: transparent; font: inherit; font-size: 12px; cursor: pointer;
+}
+.glasses-preview .preview-light-button[aria-pressed="true"] { color: #1b251c; background: #fff; }
+.glasses-preview .preview-chrome :is(button, a):focus-visible { outline: 2px solid #fff; outline-offset: 5px; }
+/* Do not give placement a z-index, opacity, transform, or isolation: the stage
+   must blend with the kitchen, not an isolated transparent parent layer. */
+.glasses-preview .preview-placement { position: absolute; left: 50%; top: 100px; width: 600px; height: 600px; }
+.glasses-preview .preview-stage {
+  position: relative; width: 600px; height: 600px; background: #000;
+  transform: scale(var(--preview-scale, 1)); transform-origin: top left;
+  mix-blend-mode: screen; overflow: auto; overscroll-behavior: contain;
+  scrollbar-width: thin; scrollbar-color: #778276 #000;
+}
+.glasses-preview .hud-surface { width: 600px; min-height: 600px; background: #000; }
+.glasses-preview .preview-caption {
+  position: fixed; z-index: 2; bottom: 25px; left: 36px; right: 36px; margin: 0;
+  color: #ffffffe0; font: 400 11px/1.5 -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  letter-spacing: .025em; text-shadow: 0 1px 15px #0006; pointer-events: none;
+}
+.glasses-preview dialog {
+  width: min(560px, calc(100vw - 32px)); max-height: min(600px, calc(100dvh - 32px));
+  background: #000; color: #fff; border: 1px solid #b5bdb0;
+}
+.glasses-preview dialog::backdrop { background: #07100899; }
+.glasses-preview #toast {
+  position: fixed; z-index: 5; bottom: 55px; max-width: min(560px, calc(100% - 32px));
+  background: #000; color: #fff;
+}
+@media (max-width: 850px) {
+  .glasses-preview .preview-chrome { left: 22px; right: 22px; gap: 16px; }
+  .glasses-preview .preview-navigation { gap: 14px; }
+  .glasses-preview .preview-title { gap: 14px; }
+}
+@media (max-width: 699px) {
+  .glasses-preview .preview-chrome { top: 17px; left: 18px; right: 18px; flex-wrap: wrap; gap: 12px; }
+  .glasses-preview .preview-wordmark { font-size: 36px; }
+  .glasses-preview .preview-title h1 { font-size: 14px; }
+  .glasses-preview .preview-navigation { width: 100%; justify-content: space-between; gap: 12px; }
+  .glasses-preview .preview-navigation a { font-size: 11px; }
+  .glasses-preview .preview-light-button { min-height: 30px; padding: 5px 11px; }
+  .glasses-preview .preview-caption { bottom: 17px; left: 18px; right: 18px; font-size: 10px; text-align: center; }
+  .glasses-preview .preview-scene { background-position: 40% center; }
+}
+@media (prefers-reduced-motion: reduce) { .glasses-preview .preview-scene { transition: none; } }
+/* Native dialog focus management, with a scene-visible desktop presentation. */
+body.glasses-preview:has(dialog[open]) .preview-stage{visibility:hidden}
+.glasses-preview dialog{background:transparent;border:0;box-shadow:none}
+.glasses-preview dialog::backdrop{background:transparent}
+.glasses-preview dialog .button{background:#ffffff21;color:#fff;box-shadow:inset 0 0 0 1px #ffffff75}
+.glasses-preview dialog :is(input,textarea,select){background:#ffffff14;color:#fff;border-color:#ffffff85}
+.glasses-preview dialog .ingredient-check{color:#fff}
+.glasses-preview dialog .ingredient-check.checked{color:#d0dbc8}
+.glasses.glasses-preview dialog .button.quiet{background:#ffffff21;color:#fff;box-shadow:inset 0 0 0 1px #ffffff75}

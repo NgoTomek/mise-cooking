@@ -1,0 +1,18 @@
+.kitchen .connect-panel{max-width:480px;margin:auto;text-align:center}
+.kitchen .connect-recipe{color:var(--muted);font-size:14px;margin:0 0 18px}
+.kitchen .connect-intro{font-size:16px;line-height:1.5;margin:0 auto 22px;max-width:330px}
+.kitchen .connect-qr{background:#fff;border-radius:16px;padding:18px;width:284px;max-width:100%;margin:0 auto 18px}
+.kitchen .connect-qr img{display:block;width:100%;height:auto;aspect-ratio:1;image-rendering:pixelated}
+.kitchen .connect-device{color:var(--muted);font-size:12px;line-height:1.5;margin:14px 0 20px}
+.kitchen .connect-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.kitchen .connect-actions .button{font-size:14px;min-height:44px;padding:10px 16px}
+.kitchen .connect-manual{text-align:left;border-top:1px solid var(--line);margin-top:24px;padding-top:10px;font-size:14px;color:var(--muted);line-height:1.6}
+.kitchen .connect-manual summary{cursor:pointer;padding:12px 0;min-height:44px;color:var(--ink)}
+.kitchen .connect-manual ol{padding-left:21px}.kitchen .connect-manual li{padding-bottom:8px}
+.kitchen .connect-manual input{font-size:13px}.kitchen .connect-manual label{font-size:12px}
+.kitchen .connect-unavailable{padding:24px 12px 14px}
+.kitchen .connect-unavailable>svg{display:block;width:96px;height:40px;margin:0 auto 28px;color:#e0e4d9}
+.kitchen .connect-unavailable h3{font-size:21px;font-weight:500;letter-spacing:-.02em;margin-bottom:14px}
+.kitchen .connect-unavailable p{max-width:350px;margin:0 auto;font-size:15px;line-height:1.6;color:var(--muted)}
+.kitchen .topbar #add-recipe{display:none!important}
+@media(max-width:540px){.kitchen dialog{padding:22px}.kitchen .connect-qr{width:250px;padding:14px}.kitchen .topbar .connect-header{padding:10px 13px;font-size:12px}}

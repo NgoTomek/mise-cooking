@@ -1,0 +1,99 @@
+/* Additive optical output: black emits no light. Scene blending belongs only
+   to the desktop preview stylesheet. */
+.glasses{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;--muted:#cfd3d9;--focus:#b5d3ff;--accent:#d9e7ff}
+.glasses .hud-surface{width:600px;max-width:100%;background:#000;color:#fff}
+.glasses .glasses-top{height:56px;padding:12px 24px 4px;gap:12px}
+.glasses .glasses-top .brand{font-family:inherit;font-style:normal;font-size:22px;letter-spacing:-.04em;font-weight:600}
+.glasses .glasses-top .brand:before{content:'◌';font-size:28px;margin-right:-16px;font-weight:400}
+.glasses .glasses-top .button{font-size:18px;min-height:40px;padding:7px 16px;border-radius:24px;background:#000;box-shadow:inset 0 0 0 1px #85888d}
+.glasses .glasses-top #add-recipe{display:none}
+.glasses .connection{display:none}
+.glasses .connection.error{display:block;margin:4px 24px;padding:6px 10px;font-size:16px}
+.glasses #main,.glasses.video-recipe #main{padding:8px 24px 16px}
+.glasses .recipe-header,.glasses.video-recipe .recipe-header{margin:0 0 16px}
+.glasses .recipe-header h1{font-family:inherit;font-size:20px;font-weight:500;color:#cfd3d9;line-height:1.25}
+.glasses .guided-live .step-heading,.glasses .video-intro .step-heading{font-size:18px;line-height:24px;margin:0 0 8px;color:#cfd3d9}
+.glasses .step-heading .phase{font-size:17px;text-transform:none;letter-spacing:0;color:#fff;font-weight:500}
+.glasses .guided-live .step-progress{height:2px;margin:0 0 16px;gap:6px}
+.glasses .step-progress span{background:#45484d}
+.glasses .step-progress span.current{background:#fff}
+.glasses .guided-stage{position:relative;grid-template-columns:240px minmax(0,1fr);gap:24px;min-height:0;margin:0 0 16px;align-items:start}
+.glasses .step-video-media{border-radius:16px;aspect-ratio:16/9;background:#000}
+.glasses .step-video-controls{gap:6px;margin-top:10px;flex-wrap:nowrap}
+.glasses .step-video-controls .button{font-size:18px;min-height:44px;padding:7px 9px;background:#27282d;color:white;border:0;border-radius:24px;letter-spacing:-.025em;white-space:nowrap}
+.glasses .step-video-controls [data-video-action=play]{background:#30333a;color:#fff}
+.glasses .step-video-controls [aria-pressed=true]{color:#b5d3ff;box-shadow:inset 0 0 0 2px #b5d3ff}
+.glasses .step-video-controls [data-video-action=retry]{font-size:16px}
+.glasses .video-status{font-size:16px;line-height:20px;max-height:40px;overflow:auto;margin:6px 0 0;min-height:0}
+.glasses .video-status[data-important=false]{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0}
+.glasses .video-credit{font-size:16px;line-height:22px;color:#cfd3d9;margin-top:7px;max-height:none;text-decoration:none}
+.video-credit-short{display:none}
+.glasses .video-credit-short{display:inline}
+.glasses .video-credit-full{display:none}
+.glasses.video-recipe .guided-label{font-family:inherit;font-size:26px;line-height:30px;font-weight:600;letter-spacing:-.035em;margin:0 0 10px}
+.glasses.video-recipe .step-text{font-size:24px;line-height:30px;max-height:150px;letter-spacing:-.02em;overflow:auto;margin:0 0 12px;scrollbar-width:thin}
+/* The intro's step text is not a focus stop, so it cannot be scrolled on the glasses: let it grow (there is room above Start). */
+.glasses.video-recipe .video-intro .step-text{max-height:none;overflow:visible}
+.glasses .step-checkpoint{font-size:18px;line-height:24px;margin:10px 0 0;padding:0;border:0;max-height:72px;color:#cfd3d9}
+.glasses .step-checkpoint>span{font-size:16px;line-height:20px;font-weight:500;letter-spacing:0;text-transform:none;color:#cfd3d9;margin-bottom:3px}
+.glasses .step-checkpoint>span:after{content:' ·'}
+.glasses .guided-clock.food-timer{position:static;width:auto;border:0;border-left:2px solid #85888d;border-radius:0;padding:0 0 0 12px;margin:14px 0 0;gap:2px;background:#000}
+.glasses.video-recipe .clock-caption{font-size:16px;line-height:20px;letter-spacing:0;color:#cfd3d9}
+.glasses .guided-clock.food-timer strong{font-size:32px;line-height:36px;font-weight:500;letter-spacing:-.04em}
+.glasses .is-overdue .clock-caption,.glasses .is-overdue .guided-clock strong,.glasses .guided-live.is-overdue .phase{color:#ff9a8e}
+.glasses.video-recipe .guided-actions .button{min-height:60px;padding:12px 24px;border-radius:34px;background:#30333a;color:#fff;font-size:24px;font-weight:500;justify-content:space-between}
+.glasses.video-recipe .guided-actions .button:after{content:'→';font-size:28px;line-height:1}
+.glasses.video-recipe .guided-actions .late-action{background:#3e1714;color:#ffb6a9;box-shadow:inset 0 0 0 1px #ff9a8e}
+.glasses .instruction-column .step-tools,.glasses .step-utilities .step-tools{margin-top:12px;gap:8px;justify-content:flex-start}
+.glasses .instruction-column .step-tools .button,.glasses .step-utilities .step-tools .button{flex:0 1 auto;background:#000;box-shadow:inset 0 0 0 1px #85888d;min-height:40px;padding:6px 14px;border-radius:24px;font-size:18px;color:#cfd3d9;font-weight:400}
+.glasses.video-recipe .upcoming{margin-top:0;border:0;display:flex;align-items:center;gap:14px;color:#cfd3d9}
+.glasses.video-recipe .upcoming-heading{font-size:16px;padding:0;white-space:nowrap;text-transform:none;letter-spacing:0}
+.glasses.video-recipe .upcoming-row{padding:0;gap:8px;min-height:28px}
+.glasses.video-recipe .upcoming-row strong{font-size:18px;font-weight:400;color:#cfd3d9}
+.glasses.video-recipe .queue-number{display:none}
+.glasses .preview-note{display:none}
+.glasses .video-intro .guided-stage{min-height:0;margin-top:16px}
+.glasses .video-intro .phase{font-size:17px}
+.glasses .video-intro .step-heading>span:last-child{font-size:16px}
+.glasses .button:focus-visible,.glasses .step-text:focus-visible,.glasses .step-checkpoint:focus-visible{outline:3px solid #b5d3ff;outline-offset:3px}
+.glasses .button:focus-visible{box-shadow:0 0 16px #8bbaff55}
+.glasses .guided-card{animation:none}
+@media(max-width:550px){
+  .glasses:not(.glasses-preview) .guided-stage{grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:16px}
+  .glasses:not(.glasses-preview) .step-video-controls{flex-wrap:wrap}
+}
+.glasses .step-video-controls [data-video-action=play]{width:50px;flex:0 0 50px;font-size:0}
+.glasses .step-video-controls [data-video-action=play]:before{content:'▶';font-size:20px;line-height:1}
+.glasses .step-video-controls [data-video-action=play][aria-label='Pause clip']:before{content:'Ⅱ';font-size:25px}
+
+.glasses .food-time-values{gap:7px;line-height:36px}
+.glasses .food-timer-heading{font-size:16px;line-height:20px;color:#cfd3d9}
+.glasses .food-target{font-size:24px;color:#cfd3d9;letter-spacing:-.025em}
+.glasses .food-timer-status{font-size:18px;line-height:24px;color:#cfd3d9}
+.glasses .guided-clock.food-timer.is-overdue{border-color:#ff9a8e}
+.glasses .food-timer.is-overdue .food-timer-status{color:#ff9a8e;font-weight:500}
+.glasses .has-food-timer .step-text{max-height:90px}
+.glasses .has-food-timer .step-checkpoint{max-height:48px}
+.glasses .step-checkpoint>span{display:inline;margin:0 5px 0 0}
+.glasses .instruction-column .step-tools .hud-more,.glasses .step-utilities .step-tools .hud-more{width:40px;padding:6px;font-size:24px;line-height:1}
+.glasses .text-only-stage{grid-template-columns:minmax(0,1fr) 195px}
+.glasses .text-only-stage .food-timer{margin-top:0}
+.glasses .step-video-controls [data-video-action=play][aria-label='Retry clip']:before{content:'↻';font-size:26px}
+/* Opt-in ?debug=input log for device testing; observes only, never takes input. */
+.input-debug{position:fixed;left:8px;right:8px;top:4px;z-index:2147483647;margin:0;padding:4px 8px;max-height:108px;overflow:hidden;background:#000000cc;border:1px solid #b5d3ff66;border-radius:6px;color:#b5d3ff;font:12px/16px ui-monospace,Menlo,monospace;white-space:pre-wrap;pointer-events:none}
+
+/* A playing clip fills the display (step-video.js adds .is-expanded only on
+   glasses, never in the tour). Black emits no light, so the covered checklist
+   simply disappears; the whole surface stays the pinch target that pauses. */
+.glasses .step-video-panel.is-expanded{position:fixed;inset:0;z-index:10;margin:0;padding:0;background:#000}
+.glasses .step-video-panel.is-expanded>.step-video-frame{position:absolute;inset:0;border-radius:0}
+.glasses .step-video-panel.is-expanded .step-video-media{display:block;width:100%;height:100%;max-height:none;aspect-ratio:auto;object-fit:contain;object-position:center;border-radius:0;background:#000}
+.glasses .step-video-panel.is-expanded>:not(.step-video-frame,.video-status){display:none}
+.glasses .step-video-panel.is-expanded>.video-status[data-important=true]{position:absolute;z-index:2;left:24px;right:24px;bottom:20px;max-height:none;margin:0;text-align:center;pointer-events:none}
+/* Shortcuts fit the 600x600 display without scrolling: nothing in the list is
+   a focus stop, so a swipe could not scroll it. */
+.glasses .shortcut-list>div{display:flex;gap:12px;align-items:baseline;padding:7px 0;border-top:1px solid #3a3d42}
+.glasses .shortcut-symbol{width:30px;flex:none;font-size:18px;line-height:22px;text-align:center;color:var(--accent)}
+.glasses .shortcut-list h3{display:inline;font-size:18px;line-height:22px;font-weight:600;margin:0 6px 0 0}
+.glasses .shortcut-list p{display:inline;font-size:17px;line-height:22px;color:var(--muted);margin:0}
+.glasses .shortcut-list>.form-help{display:block;font-size:15px;line-height:20px;margin:8px 0 0}

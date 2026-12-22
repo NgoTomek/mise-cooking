@@ -1,0 +1,27 @@
+{
+  "name": "mise-cooking-companion",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "test:parallel": "node tests/parallel-ui.cjs",
+    "test:handoffs": "node tests/handoff-ui.cjs",
+    "test:showcase": "node tests/showcase-ui.cjs",
+    "test:kitchen": "node tests/kitchen-ui.cjs",
+    "test:pairing": "node tests/pairing-ui.cjs",
+    "test:one-pinch": "node tests/early-confirm-ui.cjs",
+    "test:up-next": "node tests/up-next-ui.cjs",
+    "test:session-timeout": "node tests/session-timeout-ui.cjs",
+    "test:servings": "node tests/servings-ui.cjs",
+    "test:web-ui": "node tests/web-ui.cjs",
+    "test:fastload": "node tests/fastload-ui.cjs",
+    "test:get-ready": "node tests/get-ready-ui.cjs",
+    "test:next-clip": "node tests/next-clip-ui.cjs",
+    "test:video-expand": "node tests/video-expand-ui.cjs",
+    "test:download-all": "node tests/download-all-ui.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}

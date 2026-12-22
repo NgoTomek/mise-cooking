@@ -1,0 +1,165 @@
+/* The kitchen and the HUD share quiet type, open space and clear white controls. */
+.overview-summary{max-width:65ch;margin:14px 0 0;font-size:0.875rem;line-height:1.5;color:var(--muted);text-wrap:pretty}
+.kitchen{--paper:#f8f5ed;--surface:#252721;--ink:#faf8f0;--muted:#c5c8bb;--line:#ffffff28;--accent:#e9cf94;--focus:#ffe5a6;--accent-light:#ffffff10;background:#292f26;color:var(--ink);color-scheme:dark;isolation:isolate;font-family:Arial,Helvetica,sans-serif;min-height:100dvh}
+.kitchen-scene{position:fixed;inset:0;z-index:-1;background:linear-gradient(90deg,#131b16c9,#131914b5 45%,#111812b0),url('/assets/kitchen-preview.png') center/cover no-repeat;pointer-events:none}
+.kitchen .topbar{max-width:1512px;margin:auto;padding:30px 4vw 20px;border:0;gap:16px}
+.kitchen .brand{font-size:3.25rem;color:#fff;gap:24px}.kitchen .brand span{font-family:Arial,sans-serif;max-width:140px;font-size:0.8125rem;letter-spacing:0;line-height:1.4;color:var(--muted)}
+.kitchen .topbar nav{align-items:center;gap:8px}.kitchen .button{border-radius:30px;background:#ffffff12;color:var(--ink);font-weight:500;box-shadow:none;padding:12px 20px;min-height:44px}
+.kitchen .button.primary{background:#f5f3ea;color:#25291f}.kitchen .button.outline{background:transparent;box-shadow:inset 0 0 0 1px #ffffff42}.kitchen .button.quiet{background:transparent;color:var(--muted)}
+.kitchen .button:hover{filter:none;background:#ffffff22}.kitchen .button.primary:hover{background:white}.kitchen .button:disabled{opacity:.45}
+.kitchen #connection{max-width:1512px;margin:auto;min-height:24px;padding:0 4vw;font-size:0.75rem}.kitchen #connection.error{opacity:1;background:#582722;color:#fff}
+.kitchen .workspace{max-width:1512px;grid-template-columns:220px minmax(0,1fr);gap:44px;padding:35px 4vw 60px}
+.kitchen .library{padding-top:8px}.kitchen .section-heading{margin-bottom:18px}.kitchen .section-heading h2{font-size:0.8125rem;font-weight:500;letter-spacing:.02em;text-transform:none}.kitchen .section-heading span{color:var(--muted)}
+.kitchen .recipe-card{color:var(--ink);border:0;padding:16px 14px;border-radius:12px;margin:0 0 7px}.kitchen .recipe-card strong{font-size:0.9375rem;font-weight:500}.kitchen .recipe-card span{font-size:0.8125rem;line-height:1.5;color:#bdc2b8}.kitchen .recipe-card.active{background:#ffffff15;box-shadow:inset 0 0 0 1px #ffffff28}.kitchen .recipe-card:hover:not(.active){background:#ffffff0c}.kitchen .library-footer{font:13px/1.6 Arial,sans-serif;margin:32px 14px;color:#a5aea3}
+.kitchen h1,.kitchen h2,.kitchen .guided-label{font-family:Arial,Helvetica,sans-serif}.kitchen .overview-heading{max-width:750px;margin-bottom:27px}.kitchen .eyebrow{font-size:0.75rem;font-weight:500;letter-spacing:.1em;color:var(--accent);margin-bottom:12px}.kitchen .overview-heading h1{font-size:clamp(32px,3vw,46px);line-height:1.1;letter-spacing:-.045em;font-weight:500;margin-bottom:17px;text-wrap:balance}
+.recipe-facts{display:flex;gap:0;align-items:center;font-size:0.875rem;color:var(--muted);flex-wrap:wrap}.recipe-facts span+span:before{content:'·';display:inline-block;margin:0 11px;color:#8d9a89}
+.overview-grid{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(230px,1fr);gap:36px}.overview-main{min-width:0}.overview-preview{border-radius:14px;overflow:hidden;background:#00000020}.kitchen .overview-preview .step-video-panel{margin:0;width:100%;background:transparent;border:0;border-radius:0}.kitchen .overview-preview .step-video-media{width:100%;height:auto;aspect-ratio:16/9;max-height:none;object-fit:contain;background:#00000018}.kitchen .overview-preview .step-video-controls,.kitchen .overview-preview .video-caption,.kitchen .overview-preview .video-credit{display:none}.kitchen .overview-preview .video-status:empty{display:none}.kitchen .overview-preview .video-status{padding:10px 14px;color:#f0d5a4;font-size:0.875rem}
+.preview-caption-row{display:flex;gap:16px;justify-content:space-between;align-items:flex-start;padding:13px 0 22px;color:var(--muted);font-size:0.75rem;line-height:1.6}.preview-caption-row>a{white-space:nowrap;text-decoration:none}.caption-dot{padding:0 5px}.overview-actions{display:flex;gap:12px}.kitchen .overview-actions .primary{justify-content:space-between;gap:38px;flex:1;min-height:54px;font-size:1rem}.kitchen .overview-actions .outline{font-size:0.875rem}
+.overview-shortcuts{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);padding:22px 0;color:var(--muted);font-size:0.8125rem}.overview-shortcuts>span>span{margin-right:7px}.overview-shortcuts button,.overview-secondary button{background:transparent;color:inherit;font-size:inherit;padding:10px 0;min-height:44px;text-decoration:underline;text-underline-offset:4px}.overview-secondary{display:flex;gap:12px;justify-content:space-between;align-items:center;color:#aeb7a8;font-size:0.75rem}.overview-secondary span{max-width:65%;text-align:right;line-height:1.5}
+.ingredient-preflight{border-left:1px solid var(--line);padding-left:28px;min-width:0}.preflight-heading{display:flex;align-items:center;justify-content:space-between;gap:12px}.preflight-heading .eyebrow{display:block;margin-bottom:8px}.preflight-heading h2{font-size:1.5rem;font-weight:500;letter-spacing:-.035em;margin-bottom:0}.ingredient-progress{font-size:0.8125rem;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}.ingredient-preflight>p{font-size:0.8125rem;line-height:1.6;color:var(--muted);margin:12px 0 0}.kitchen .ingredient-list{margin-top:13px}.kitchen .ingredient-check{color:var(--ink);font-size:0.875rem;min-height:46px;gap:12px;align-items:center}.kitchen .check-box{width:19px;height:19px;border-color:#aeb8a6;margin-top:0;border-radius:5px}.kitchen .ingredient-check.checked{color:#a9b4a1}.kitchen .ingredient-check.checked .check-box{background:#e5ebd9;color:#243521}.ingredient-footnote{padding-top:12px}.running-note{margin-top:22px;font-size:0.8125rem;line-height:1.6;color:var(--accent)}.running-note .button{padding-left:0;font-size:0.8125rem}.recipe-text-preview{min-height:250px;padding:32px;display:flex;flex-direction:column;justify-content:center;background:#ffffff08}.recipe-text-preview>span{font-size:0.75rem;color:var(--accent);margin-bottom:12px}.recipe-text-preview h2{font-size:1.75rem;margin-bottom:12px}.recipe-text-preview p{font-size:1.0625rem;line-height:1.5;color:var(--muted);margin:0;max-width:450px}
+.kitchen-return{display:none!important}.kitchen.cooking-screen .kitchen-return,.kitchen.reading-screen .kitchen-return{display:inline-flex!important}.kitchen.cooking-screen .topbar #add-recipe,.kitchen.cooking-screen .topbar #mealie{display:none}.kitchen.cooking-screen .workspace{display:block;max-width:1100px}.kitchen.cooking-screen .library,.kitchen.cooking-screen .recipe-header,.kitchen.cooking-screen .recipe-select-mobile,.kitchen.cooking-screen .ingredients{display:none}.kitchen.cooking-screen .cooking-grid{display:block}.kitchen .step-card{background:#131a1475;border:1px solid var(--line);padding:28px;border-radius:18px}.kitchen .step-text{color:var(--ink)}.kitchen .guided-live .guided-clock{background:#ffffff0c;border-color:var(--line);color:var(--ink)}.kitchen .clock-caption,.kitchen .clock-note{color:var(--muted)}.kitchen .guided-live .guided-clock.is-overdue{background:#5c241f;color:#ffb5a4}.kitchen .button.late-action{background:#a63d2d;color:white}.kitchen .late-row strong{color:#ffac98}.kitchen .amount{background:#ffffff12;color:var(--ink)}.kitchen .timer{background:#ffffff0d;border:1px solid var(--line)}.kitchen .timer.due{background:#7a3128}.kitchen .step-progress span.done{background:#e5e9da}.kitchen .recipe-description,.kitchen .summary-copy{color:var(--muted)}.kitchen .demo-bar{background:#3c3921;color:#f6e1a6;border-color:#d5b85b44}.kitchen .notes-panel textarea{background:#182219b3}
+.kitchen dialog{background:#263027f5;border:1px solid #ffffff30;border-radius:20px;box-shadow:0 25px 100px #0007;padding:28px}.kitchen dialog::backdrop{background:#08110980;backdrop-filter:blur(10px)}.kitchen .dialog-heading h2{font-size:1.5625rem;font-weight:500}.kitchen .form-help{color:var(--muted)}.kitchen input,.kitchen textarea,.kitchen select{background:#17231fc0;color:var(--ink);border-color:#ffffff38}.kitchen .form-error{color:#ffb7a4}.kitchen #toast{background:#eef0e6;color:#213021}.kitchen .dialog-tabs button{color:var(--ink);background:#ffffff10}.kitchen .dialog-tabs button[aria-pressed=true]{color:#213021;background:#eef0e6}.shortcut-list>div{display:flex;gap:22px;padding:20px 0;border-top:1px solid var(--line)}.shortcut-symbol{width:42px;flex:none;font-size:1.5625rem;font-variant-numeric:tabular-nums;color:var(--accent)}.shortcut-list h3{font-size:1rem;font-weight:500;margin-bottom:7px}.shortcut-list p{color:var(--muted);font-size:0.875rem;line-height:1.6;margin:0}
+@media(min-width:1101px){.kitchen.cooking-screen .video-first-cook .checklist-workspace.has-timers{grid-template-columns:minmax(0,1fr) 185px}.kitchen.cooking-screen .video-first-cook .step-video-panel{max-width:620px}.kitchen.cooking-screen .video-first-cook .step-video-media{height:auto;aspect-ratio:16/9}}
+@media(max-width:1200px){.kitchen .workspace{grid-template-columns:190px minmax(0,1fr);gap:28px}.overview-grid{grid-template-columns:minmax(0,1fr);gap:28px}.ingredient-preflight{border-left:0;border-top:1px solid var(--line);padding:24px 0 0}.ingredient-preflight .ingredient-list{display:grid;grid-template-columns:1fr 1fr;gap:0 22px}.kitchen .topbar #mealie{display:none}}
+@media(max-width:760px){.kitchen .topbar{padding:24px 22px 14px;align-items:center}.kitchen .brand{font-size:2.75rem}.kitchen .brand span{display:none}.kitchen .topbar nav{gap:0}.kitchen .topbar .button{font-size:0.8125rem;padding:10px}.kitchen .topbar nav>a{display:none}.kitchen #connection{padding:0 22px}.kitchen .workspace{display:flex;flex-direction:column;padding:18px 22px 40px;gap:24px}.kitchen .library{display:block;min-width:0}.kitchen .library .section-heading{margin-bottom:10px}.kitchen #recipe-list{display:flex;gap:10px;overflow-x:auto;padding:4px 0 8px;scrollbar-width:thin}.kitchen #recipe-list .recipe-card{flex:0 0 200px;margin:0;padding:12px;min-height:90px;background:#ffffff08}.kitchen .library-footer{display:none}.kitchen .overview-heading{margin-bottom:22px}.kitchen .overview-heading h1{font-size:2.0625rem;max-width:600px}.overview-grid{gap:25px}.overview-actions{gap:8px}.kitchen .overview-actions .primary{font-size:0.875rem;gap:14px;padding:14px 18px}.kitchen .overview-actions .outline{font-size:0.875rem;padding:12px 16px}.preview-caption-row{font-size:0.75rem;gap:10px}.preview-caption-row>a{max-width:100px;white-space:normal;text-align:right}.overview-shortcuts{font-size:0.75rem;gap:8px}.ingredient-preflight .ingredient-list{display:block}.kitchen.cooking-screen .workspace{padding:18px 15px 35px}.kitchen .step-card{padding:20px}.kitchen .recipe-select-mobile{display:none}.kitchen .video-first-cook .checklist-workspace{grid-template-columns:minmax(0,1fr)}.kitchen .video-first-cook .background-rail{border-left:0;border-top:1px solid var(--line);padding:16px 0 0}.kitchen .video-first-cook .step-video-media{height:auto;aspect-ratio:16/9}.kitchen .video-first-cook .current-controls{flex-wrap:wrap}.kitchen .summary-row{font-size:0.75rem}}
+
+.kitchen .overview-preview .video-status:not([data-important="true"]){display:none}
+
+.kitchen .overview-preview .step-video-panel:has(.video-status[data-important="true"]) .video-credit{display:block;padding:0 14px 12px;font-size:0.8125rem;color:var(--accent)}
+
+.kitchen.cooking-screen .step-video-controls,.kitchen.cooking-screen .video-caption,.kitchen.cooking-screen .video-credit,.kitchen.cooking-screen .video-status:not([data-important="true"]){display:none}
+.kitchen.cooking-screen .step-video-panel[data-video-error="true"] .video-credit{display:block;font-size:0.8125rem;color:var(--accent);margin:10px 0}
+.kitchen.cooking-screen .video-status[data-important="true"]{color:var(--accent);font-size:0.875rem;line-height:1.5}
+.kitchen.cooking-screen .demo-bar{padding:9px 14px;margin-bottom:15px;background:#ffffff0b;border-color:var(--line)}
+.kitchen.cooking-screen .demo-bar>div>span{display:none}
+@media(max-width:760px){.overview-actions{flex-wrap:wrap}.kitchen .overview-actions [data-action="start-on-glasses"]{flex:1 0 100%}}
+
+/* Servings stepper (recipe overview and Shop & prep). Large targets for thumbs. */
+.servings-control{margin:0 0 14px}
+.servings-stepper{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:30px;padding:4px 6px 4px 16px}
+.servings-label{font-size:0.875rem;color:var(--muted);margin-right:6px}
+.servings-step{width:44px;height:44px;border-radius:50%;border:0;background:#ffffff14;color:var(--ink);font-size:1.375rem;line-height:1;cursor:pointer;display:inline-flex;align-items:center;justify-content:center}
+.servings-step:hover{background:#ffffff26}
+.servings-step:disabled{opacity:.35;cursor:default}
+.servings-step:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+.servings-value{min-width:2ch;text-align:center;font-size:1.25rem;font-variant-numeric:tabular-nums}
+.servings-notes p,.servings-unavailable{font-size:0.875rem;line-height:1.55;color:var(--muted);margin:8px 0 0}
+.servings-notes p+p{margin-top:2px}
+.servings-unavailable{margin:0 0 14px}
+.ingredients-for{font-size:0.9375rem;color:var(--muted);letter-spacing:0}
+.amount-tag{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:10px;font-size:0.8125rem;line-height:18px;color:var(--accent);border:1px solid #e9cf9455;vertical-align:1px;white-space:nowrap}
+
+/* Shop & prep (phone / laptop). Mobile-first; whole rows are tap targets. */
+.shop-prep{max-width:720px;margin:0 auto}
+.shop-prep-head .eyebrow{display:block;margin:14px 0 6px}
+.shop-prep-head h1{font-size:1.875rem;margin:0 0 16px;letter-spacing:-.03em}
+.kitchen .shop-back{padding-left:0;min-height:44px}
+.shop-section,.prep-section{border-top:1px solid var(--line);padding:20px 0 6px}
+.shop-section-heading{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.shop-section-heading h2{font-size:1.375rem;font-weight:500;margin:0}
+.shop-count{font-size:0.8125rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.shop-prep .form-help{font-size:0.875rem;line-height:1.55;color:var(--muted);margin:8px 0 6px}
+.shop-list{list-style:none;margin:6px 0 0;padding:0}
+.shop-item{font-weight:400;letter-spacing:0;text-transform:none;display:flex;align-items:flex-start;gap:14px;min-height:52px;padding:13px 4px;border-bottom:1px solid #ffffff12;cursor:pointer;position:relative}
+.shop-item input{position:absolute;opacity:0;width:26px;height:26px;margin:0;left:4px;top:13px;cursor:pointer}
+.shop-box{flex:0 0 24px;height:24px;border:1.5px solid #aeb8a6;border-radius:6px;display:inline-flex;align-items:center;justify-content:center;margin-top:1px}
+.shop-item input:checked+.shop-box{background:#e5ebd9;border-color:#e5ebd9}
+.shop-item input:checked+.shop-box::after{content:'✓';color:#243521;font-size:0.9375rem;font-weight:700}
+.shop-item input:focus-visible+.shop-box{outline:3px solid var(--focus);outline-offset:3px}
+.shop-body{display:flex;flex-direction:column;gap:4px;min-width:0;font-size:1rem;line-height:1.4;overflow-wrap:anywhere}
+.shop-item.is-checked .shop-text{color:#a9b4a1}
+.shop-body .amount-tag{align-self:flex-start;margin-left:0}
+.prep-source,.prep-text{font-size:0.875rem;color:var(--muted);line-height:1.5}
+.shop-body strong{font-weight:600}
+.prep-amounts{font-size:0.875rem;color:var(--ink);line-height:1.5}
+.shop-empty{font-size:0.875rem;color:var(--muted);line-height:1.6;margin:10px 0}
+.shop-prep-start{padding:18px 0 30px}
+.kitchen .shop-prep-start .primary{width:100%;min-height:56px;font-size:1rem;justify-content:center}
+
+/* Prep: plain recipe notes (information, not ticks) and the overnight span. */
+.prep-info{list-style:none;margin:8px 0 4px;padding:0}.prep-info li,.prep-overnight{font-size:0.875rem;line-height:1.55;color:var(--ink);margin:6px 0;padding-left:12px;border-left:2px solid var(--line)}
+.shop-text .prep-source{font-weight:400;margin-left:6px}
+
+/* ---- Web UI: phone-first recipe page, readable text, one header row. ---- */
+/* Skip link: hidden until focused. */
+.skip-link{position:absolute;left:12px;top:-60px;z-index:30;padding:10px 16px;border-radius:22px;background:#f5f3ea;color:#25291f;font-size:.875rem;text-decoration:none}
+.skip-link:focus{top:12px}
+.kitchen #main:focus{outline:none}
+/* Connection line: opaque, readable, a quiet chip. */
+.kitchen:not(.glasses) #connection{font-size:.75rem;opacity:1;color:#dfe3d6}
+.kitchen:not(.glasses):not(.dashboard-screen) #connection:not(:empty):not(.error){display:block;width:max-content;max-width:calc(100% - 8vw);margin:0 auto 0 4vw;padding:3px 10px;min-height:0;border-radius:12px;background:#111a15cc;box-shadow:inset 0 0 0 1px #ffffff1f}
+.kitchen:not(.glasses) #connection.error{font-size:.8125rem;padding:8px 4vw}
+/* Header: one row on every phone screen. The preview button shortens below 400px. */
+.kitchen .topbar nav{flex-wrap:nowrap}
+.kitchen .topbar .button{font-size:.875rem;white-space:nowrap}
+.nav-short{display:none}
+@media(max-width:760px){.kitchen .topbar{padding:16px 16px 10px;gap:8px;align-items:center}.kitchen .brand{font-size:2.5rem}.kitchen .topbar .button{padding:10px 9px;min-height:44px;font-size:.875rem}.kitchen:not(.glasses):not(.dashboard-screen) #connection:not(:empty):not(.error){margin-left:16px}}
+@media(max-width:374px){.kitchen .brand{font-size:2.125rem}.kitchen .topbar .button{padding:10px 7px}.nav-full{display:none}.nav-short{display:inline}}
+.kitchen.dashboard-screen .topbar .button{font-size:.875rem}
+@media(max-width:540px){.kitchen.dashboard-screen .topbar{padding:16px 16px 12px}.kitchen.dashboard-screen .topbar .brand{font-size:2.5rem}.kitchen.dashboard-screen .topbar .button{font-size:.875rem;padding:10px 9px}.kitchen.dashboard-screen .workspace{padding:20px 16px 27px}.kitchen.dashboard-screen #connection{padding-inline:16px}}
+@media(max-width:374px){.kitchen.dashboard-screen .topbar .brand{font-size:2.125rem}.kitchen.dashboard-screen .topbar .button{padding:10px 7px}}
+
+/* Recipe page and Shop & prep: the dashboard is the only catalogue. */
+.kitchen.recipe-screen .library{display:none}
+.kitchen.recipe-screen .workspace{display:block;max-width:1280px}
+.overview-back{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin:0 0 6px;color:var(--muted);font-size:.875rem;text-decoration:none}
+.overview-back:hover{color:var(--ink)}
+.kitchen .overview-heading h1{font-size:clamp(1.875rem,2.6vw,2.5rem);margin-bottom:12px}
+.kitchen .overview-heading{margin-bottom:20px}
+.recipe-facts{font-size:.875rem}
+.overview-summary{font-size:.9375rem}
+/* Video, then the credit right under it with the Original recipe link. */
+.preview-caption-row{padding:10px 0 4px;font-size:.8125rem}
+.caption-touch{display:none}
+@media(hover:none),(pointer:coarse){.caption-pointer{display:none}.caption-touch{display:inline}}
+.kitchen .overview-credit{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;margin:0 0 16px;font-size:.8125rem;line-height:1.5;color:#c9d0c2}
+.overview-source{display:inline-flex;align-items:center;gap:4px;min-height:24px;padding:2px 0;color:var(--ink);text-underline-offset:3px}
+@media(pointer:coarse){.overview-source{min-height:44px}}
+/* Start first, with its servings; then "Before you cook"; then the preview link. */
+.overview-start{display:flex;flex-wrap:wrap;align-items:center;gap:12px 16px;margin:4px 0 18px}
+.overview-start .servings-control{margin:0}
+.kitchen .overview-start .button.primary{flex:1 1 220px;min-height:54px;font-size:1rem;justify-content:center}
+.overview-start .servings-notes{flex-basis:100%}
+.overview-before{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.overview-before-title{font-size:.8125rem;color:var(--muted)}
+.overview-before .overview-actions{display:flex;flex-wrap:wrap;gap:10px}
+.kitchen .overview-before .overview-actions .button{font-size:.875rem;min-height:44px;padding:10px 16px}
+.overview-text-link{display:inline;min-height:0;margin:0;padding:0;background:none;border:0;border-radius:0;color:var(--ink);font:inherit;line-height:inherit;vertical-align:baseline;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+/* A link inside the sentence keeps the sentence's line spacing (an inline
+   target in text is exempt from the 24 px target size); a touch screen gets a
+   taller tap area from padding that does not move the lines. */
+@media(pointer:coarse){.overview-text-link{padding:10px 0;margin:-10px 0}}
+.kitchen .overview-device-note{font-size:.875rem;margin-top:14px}
+.servings-step[aria-disabled=true]{opacity:.35;cursor:default}
+.servings-value:focus{outline:none}
+.kitchen .ingredient-preflight>p,.ingredient-footnote,.running-note{font-size:.875rem}
+.kitchen .ingredient-progress{font-size:.8125rem}
+/* Laptops: actions beside the clip, so Start is in the first screen. */
+@media(min-width:1101px){
+  .overview-stage{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,1fr);gap:28px;align-items:start}
+  .kitchen .overview-preview .step-video-media{max-height:44vh}
+  .overview-stage .overview-start{margin-top:0}
+}
+@media(min-width:761px) and (max-width:1100px){.kitchen .overview-preview .step-video-media{max-height:40vh}}
+/* Phones: servings and Start stay at the bottom of the screen. */
+@media(max-width:760px){
+  .kitchen.recipe-screen:not(.shop-screen) #main{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+  .kitchen.recipe-screen .overview-start{position:fixed;z-index:15;left:0;right:0;bottom:0;margin:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));gap:10px;flex-wrap:nowrap;background:#18201bf2;backdrop-filter:blur(14px);box-shadow:0 -1px 0 #ffffff24,0 -12px 30px #0006}
+  .kitchen.recipe-screen .overview-start .servings-stepper{padding:2px 4px 2px 12px;gap:2px}
+  .kitchen.recipe-screen .overview-start .servings-label{font-size:.8125rem;margin-right:2px}
+  .kitchen.recipe-screen .overview-start .servings-notes{display:none}
+  .kitchen .overview-start .button.primary{flex:1 1 auto;min-width:0;min-height:50px;padding:10px 12px;font-size:.9375rem}
+  .kitchen.recipe-screen #toast{bottom:calc(88px + env(safe-area-inset-bottom))}
+  .overview-before .overview-actions{width:100%}.kitchen .overview-before .overview-actions .button{flex:1 1 auto}
+  .overview-before{margin-top:10px}
+  /* Shop & prep: the same Start bar at the bottom of the screen. */
+  .kitchen.shop-screen #main{padding-bottom:calc(96px + env(safe-area-inset-bottom))}
+  .kitchen.shop-screen .shop-prep-start{position:fixed;z-index:15;left:0;right:0;bottom:0;margin:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:#18201bf2;backdrop-filter:blur(14px);box-shadow:0 -1px 0 #ffffff24,0 -12px 30px #0006}
+  .kitchen.shop-screen .shop-prep-start .primary{min-height:50px}
+}
+@media(max-width:360px){.kitchen.recipe-screen .overview-start .servings-label{display:none}.kitchen.recipe-screen .overview-start .servings-stepper{padding-left:4px}}
+/* Servings notes (scaled amounts, times unchanged, eggs): once, under Start. */
+.overview-servings-notes:empty{display:none}
+.overview-servings-notes .servings-notes p:first-child{margin-top:0}
+.overview-servings-notes{margin:-6px 0 16px}
+@media(max-width:760px){.overview-servings-notes{margin:0 0 14px}}

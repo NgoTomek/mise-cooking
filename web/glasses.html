@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" class="glasses-page">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#000000">
+  <meta name="mrbd-web-app-capable" content="yes"><meta name="application-name" content="Mise"><meta name="description" content="Step-by-step cooking and food timers.">
+  <title>Mise — cooking</title><link rel="icon" href="/icon.png" type="image/png">
+  <script>if(new URLSearchParams(location.search).get('preview')==='1')document.documentElement.classList.add('glasses-preview');</script>
+  <link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/glasses-hud.css"><link rel="stylesheet" href="/parallel.css"><link rel="stylesheet" href="/glasses-preview.css"><link rel="stylesheet" href="/video-surface.css"><link rel="stylesheet" href="/showcase.css"><link rel="stylesheet" href="/pairing.css"><link rel="stylesheet" href="/get-ready.css">
+</head>
+<body class="glasses">
+  <script>document.body.classList.toggle('glasses-preview',document.documentElement.classList.contains('glasses-preview'));</script>
+  <div class="preview-scene" aria-hidden="true"></div>
+  <header class="preview-chrome" hidden>
+    <div class="preview-title"><span class="preview-wordmark">mise</span><div><h1>Glasses preview</h1><p>Illustrative see-through view</p></div></div>
+    <nav class="preview-navigation" aria-label="Preview controls">
+      <div class="preview-lighting" role="group" aria-label="Preview lighting"><button type="button" class="preview-light-button" data-preview-light="day" aria-pressed="true">Day</button><button type="button" class="preview-light-button" data-preview-light="evening" aria-pressed="false">Evening</button></div>
+      <a data-preview-device href="/glasses">Device view ↗</a><a data-preview-kitchen href="/">Back to kitchen</a>
+    </nav>
+  </header>
+  <div class="preview-placement"><div class="preview-stage"><div class="hud-surface">
+    <header class="glasses-top"><span class="brand">mise</span><button id="choose-recipe" class="button quiet">Recipes</button><button id="add-recipe" class="button quiet" hidden>Add</button></header>
+    <div id="connection" class="connection" role="status">Opening your kitchen…</div>
+    <main id="main"><div class="loading">Getting your recipe ready…</div></main>
+  </div></div></div>
+  <section id="showcase-controls" class="showcase-controls" aria-label="Guided demo controls" hidden></section>
+  <p class="preview-caption" hidden>Generated kitchen scene · illustrative display simulation</p>
+  <dialog id="modal" aria-labelledby="modal-title"><div class="dialog-heading"><h2 id="modal-title"></h2><button id="close-modal" class="button quiet" aria-label="Close">Close</button></div><div id="modal-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <script type="module" src="/input-debug.js"></script><script type="module" src="/glasses-preview.js"></script><script type="module" src="/app.js"></script>
+</body></html>

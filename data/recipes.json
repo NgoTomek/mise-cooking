@@ -1,0 +1,1051 @@
+[
+  {
+    "id": "carbonara",
+    "title": "PASTA CARBONARA",
+    "description": "",
+    "servings": 2,
+    "sourceUrl": "https://github.com/levin-riegner/lr-rbm-demos/tree/a3de062530734fa5038d233590f97f9aa3de9f0c/cooking-hud",
+    "ingredients": [
+      "8 oz Spaghetti",
+      "4 oz Guanciale or pancetta",
+      "2 Large eggs",
+      "1 Egg yolk",
+      "1 cup Pecorino Romano",
+      "1 tsp Black pepper, cracked",
+      "1 tbsp Kosher salt (for water)"
+    ],
+    "steps": [
+      {
+        "text": "Cube 4 oz guanciale into 1/4\" pieces.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p1"
+      },
+      {
+        "text": "Crack 2 whole eggs + 1 yolk into a bowl.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p2"
+      },
+      {
+        "text": "Grate 1 cup pecorino fine, whisk into the eggs.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p3"
+      },
+      {
+        "text": "Crack 1 tsp pepper coarsely, set aside.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p4"
+      },
+      {
+        "text": "Fill a wide pot with water, add 1 tbsp salt.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p5"
+      },
+      {
+        "text": "Bring the salted water to a rolling boil.",
+        "ingredients": [],
+        "timerSeconds": 360,
+        "timerLabel": "BOIL",
+        "phase": "cook",
+        "sourceStepId": "c1"
+      },
+      {
+        "text": "Add spaghetti, cook al dente.",
+        "ingredients": [],
+        "timerSeconds": 540,
+        "timerLabel": "PASTA",
+        "phase": "cook",
+        "sourceStepId": "c2"
+      },
+      {
+        "text": "Render guanciale in a cold pan over medium until crisp.",
+        "ingredients": [],
+        "timerSeconds": 420,
+        "timerLabel": "RENDER",
+        "phase": "cook",
+        "sourceStepId": "c3"
+      },
+      {
+        "text": "Reserve 1 cup pasta water. Drain pasta.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c4"
+      },
+      {
+        "text": "Off heat: toss pasta into the pan with guanciale.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c5"
+      },
+      {
+        "text": "Pour egg mixture in, tossing fast. Add pasta water until silky.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c6"
+      },
+      {
+        "text": "Plate. Top with extra pecorino + cracked pepper.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c7"
+      }
+    ],
+    "tags": [
+      "Italian"
+    ],
+    "totalMinutes": 25
+  },
+  {
+    "id": "salmon",
+    "title": "SHEET PAN SALMON",
+    "description": "",
+    "servings": 2,
+    "sourceUrl": "https://github.com/levin-riegner/lr-rbm-demos/tree/a3de062530734fa5038d233590f97f9aa3de9f0c/cooking-hud",
+    "ingredients": [
+      "2 (6 oz) Salmon fillets, skin-on",
+      "1 lb Asparagus, trimmed",
+      "1 Lemon",
+      "3 cloves Garlic",
+      "3 tbsp Olive oil",
+      "1 tsp Flaky salt",
+      "1/2 tsp Black pepper",
+      "1 tbsp Fresh dill"
+    ],
+    "steps": [
+      {
+        "text": "Preheat the oven to 425°F.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p1"
+      },
+      {
+        "text": "Pat 2 (6 oz) salmon fillets dry with a paper towel.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p2"
+      },
+      {
+        "text": "Trim woody ends from 1 lb asparagus.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p3"
+      },
+      {
+        "text": "Mince 3 cloves garlic. Slice 1 lemon into thin rounds.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p4"
+      },
+      {
+        "text": "Whisk 3 tbsp oil + garlic + 1 tsp salt + 1/2 tsp pepper in a small bowl.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p5"
+      },
+      {
+        "text": "Toss asparagus with half the oil mix on a sheet pan.",
+        "ingredients": [],
+        "timerSeconds": 60,
+        "timerLabel": "TOSS",
+        "phase": "cook",
+        "sourceStepId": "c1"
+      },
+      {
+        "text": "Roast asparagus alone, top rack.",
+        "ingredients": [],
+        "timerSeconds": 300,
+        "timerLabel": "ROAST",
+        "phase": "cook",
+        "sourceStepId": "c2"
+      },
+      {
+        "text": "Brush salmon with the rest. Lay lemon rounds on top.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c3"
+      },
+      {
+        "text": "Push asparagus aside, add salmon, return to oven.",
+        "ingredients": [],
+        "timerSeconds": 720,
+        "timerLabel": "BAKE",
+        "phase": "cook",
+        "sourceStepId": "c4"
+      },
+      {
+        "text": "Rest 2 minutes off the heat.",
+        "ingredients": [],
+        "timerSeconds": 120,
+        "timerLabel": "REST",
+        "phase": "cook",
+        "sourceStepId": "c5"
+      },
+      {
+        "text": "Plate, scatter dill, finish with flaky salt.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c6"
+      }
+    ],
+    "tags": [
+      "Weeknight"
+    ],
+    "totalMinutes": 30
+  },
+  {
+    "id": "stirfry",
+    "title": "CHICKEN STIR FRY",
+    "description": "",
+    "servings": 2,
+    "sourceUrl": "https://github.com/levin-riegner/lr-rbm-demos/tree/a3de062530734fa5038d233590f97f9aa3de9f0c/cooking-hud",
+    "ingredients": [
+      "1 lb Chicken thigh, boneless",
+      "2 cups Mixed vegetables",
+      "2 large Red bell peppers",
+      "3 tbsp Soy sauce",
+      "1 tbsp Sesame oil",
+      "1 tbsp Cornstarch",
+      "2 cloves Garlic",
+      "1 in Ginger, fresh",
+      "2 cups Jasmine rice, cooked"
+    ],
+    "steps": [
+      {
+        "text": "Slice 1 lb chicken into 1/2\" strips.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p1"
+      },
+      {
+        "text": "Toss chicken with 1 tbsp cornstarch + 1 tbsp soy.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p2"
+      },
+      {
+        "text": "Core 2 red peppers, slice into 1/4\" strips.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p3"
+      },
+      {
+        "text": "Mince 2 cloves garlic. Grate 1 in ginger.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p4"
+      },
+      {
+        "text": "Mix sauce: 2 tbsp soy + 1 tbsp sesame oil + splash of water.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p5"
+      },
+      {
+        "text": "Have 2 cups rice warm and ready to serve.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p6"
+      },
+      {
+        "text": "Heat a wok or wide skillet over high until smoking.",
+        "ingredients": [],
+        "timerSeconds": 180,
+        "timerLabel": "HEAT",
+        "phase": "cook",
+        "sourceStepId": "c1"
+      },
+      {
+        "text": "Add oil, then chicken in one layer. Don’t move.",
+        "ingredients": [],
+        "timerSeconds": 90,
+        "timerLabel": "SEAR",
+        "phase": "cook",
+        "sourceStepId": "c2"
+      },
+      {
+        "text": "Stir + sear until cooked through.",
+        "ingredients": [],
+        "timerSeconds": 240,
+        "timerLabel": "CHICKEN",
+        "phase": "cook",
+        "sourceStepId": "c3"
+      },
+      {
+        "text": "Push to side, add garlic + ginger, 20 seconds.",
+        "ingredients": [],
+        "timerSeconds": 20,
+        "timerLabel": "GARLIC",
+        "phase": "cook",
+        "sourceStepId": "c4"
+      },
+      {
+        "text": "Add red peppers, toss until edges char.",
+        "ingredients": [],
+        "timerSeconds": 120,
+        "timerLabel": "PEPPERS",
+        "phase": "cook",
+        "sourceStepId": "c5"
+      },
+      {
+        "text": "Add remaining vegetables. Toss to crisp-tender.",
+        "ingredients": [],
+        "timerSeconds": 180,
+        "timerLabel": "VEGGIES",
+        "phase": "cook",
+        "sourceStepId": "c6"
+      },
+      {
+        "text": "Pour sauce in, toss to coat, 30 seconds.",
+        "ingredients": [],
+        "timerSeconds": 30,
+        "timerLabel": "SAUCE",
+        "phase": "cook",
+        "sourceStepId": "c7"
+      },
+      {
+        "text": "Spoon over rice. Serve immediately.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c8"
+      }
+    ],
+    "tags": [
+      "One Pan"
+    ],
+    "totalMinutes": 20
+  },
+  {
+    "id": "oats",
+    "title": "OVERNIGHT OATS",
+    "description": "",
+    "servings": 1,
+    "sourceUrl": "https://github.com/levin-riegner/lr-rbm-demos/tree/a3de062530734fa5038d233590f97f9aa3de9f0c/cooking-hud",
+    "ingredients": [
+      "1/2 cup Rolled oats",
+      "1/2 cup Milk or oat milk",
+      "1/4 cup Greek yogurt",
+      "1 tbsp Chia seeds",
+      "1 tbsp Maple syrup",
+      "1/2 cup Berries, fresh or frozen"
+    ],
+    "steps": [
+      {
+        "text": "Find a clean jar or container with a lid.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p1"
+      },
+      {
+        "text": "Measure 1/2 cup oats into the jar.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p2"
+      },
+      {
+        "text": "Add 1 tbsp chia seeds.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p3"
+      },
+      {
+        "text": "Pour milk + yogurt into the jar.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c1"
+      },
+      {
+        "text": "Add maple syrup. Stir well to combine.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c2"
+      },
+      {
+        "text": "Top with berries. Seal the jar.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c3"
+      },
+      {
+        "text": "Refrigerate at least 4 hours, or overnight.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c4"
+      },
+      {
+        "text": "Stir before eating. Add toppings to taste.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c5"
+      }
+    ],
+    "tags": [
+      "Breakfast"
+    ],
+    "totalMinutes": 5
+  },
+  {
+    "id": "tomato-soup",
+    "title": "TOMATO SOUP",
+    "description": "",
+    "servings": 4,
+    "sourceUrl": "https://github.com/levin-riegner/lr-rbm-demos/tree/a3de062530734fa5038d233590f97f9aa3de9f0c/cooking-hud",
+    "ingredients": [
+      "2 lbs Roma tomatoes",
+      "1 Yellow onion",
+      "3 cloves Garlic",
+      "2 tbsp Olive oil",
+      "2 cups Vegetable broth",
+      "1/2 cup Heavy cream",
+      "1 tsp Sugar",
+      "1 tbsp Fresh basil"
+    ],
+    "steps": [
+      {
+        "text": "Halve 2 lbs tomatoes, remove cores.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p1"
+      },
+      {
+        "text": "Dice 1 yellow onion.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p2"
+      },
+      {
+        "text": "Mince 3 cloves garlic.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p3"
+      },
+      {
+        "text": "Chop 1 tbsp basil leaves.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p4"
+      },
+      {
+        "text": "Heat olive oil in a pot over medium.",
+        "ingredients": [],
+        "timerSeconds": 120,
+        "timerLabel": "HEAT",
+        "phase": "cook",
+        "sourceStepId": "c1"
+      },
+      {
+        "text": "Sauté onion until soft.",
+        "ingredients": [],
+        "timerSeconds": 240,
+        "timerLabel": "ONION",
+        "phase": "cook",
+        "sourceStepId": "c2"
+      },
+      {
+        "text": "Add garlic, stir 30 seconds.",
+        "ingredients": [],
+        "timerSeconds": 30,
+        "timerLabel": "GARLIC",
+        "phase": "cook",
+        "sourceStepId": "c3"
+      },
+      {
+        "text": "Add tomatoes, broth, sugar. Bring to a simmer.",
+        "ingredients": [],
+        "timerSeconds": 600,
+        "timerLabel": "SIMMER",
+        "phase": "cook",
+        "sourceStepId": "c4"
+      },
+      {
+        "text": "Blend smooth with an immersion blender.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c5"
+      },
+      {
+        "text": "Stir in cream + salt + pepper. Warm through.",
+        "ingredients": [],
+        "timerSeconds": 60,
+        "timerLabel": "WARM",
+        "phase": "cook",
+        "sourceStepId": "c6"
+      },
+      {
+        "text": "Ladle into bowls, top with basil.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c7"
+      }
+    ],
+    "tags": [
+      "Comfort"
+    ],
+    "totalMinutes": 35
+  },
+  {
+    "id": "greek-salad",
+    "title": "GREEK SALAD",
+    "description": "",
+    "servings": 4,
+    "sourceUrl": "https://github.com/levin-riegner/lr-rbm-demos/tree/a3de062530734fa5038d233590f97f9aa3de9f0c/cooking-hud",
+    "ingredients": [
+      "3 Tomatoes",
+      "1 English cucumber",
+      "1/2 Red onion",
+      "1 cup Kalamata olives",
+      "8 oz Feta cheese, block",
+      "1/4 cup Olive oil",
+      "2 tbsp Red wine vinegar",
+      "1 tsp Dried oregano",
+      "1/2 tsp Flaky salt"
+    ],
+    "steps": [
+      {
+        "text": "Cut 3 tomatoes into thick wedges.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p1"
+      },
+      {
+        "text": "Slice 1 cucumber into thick half-moons.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p2"
+      },
+      {
+        "text": "Slice 1/2 red onion paper-thin.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p3"
+      },
+      {
+        "text": "Cut 8 oz feta into rough cubes.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p4"
+      },
+      {
+        "text": "Layer tomatoes, cucumber, onion in a wide bowl.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c1"
+      },
+      {
+        "text": "Whisk oil, vinegar, oregano, salt for dressing.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c2"
+      },
+      {
+        "text": "Pour dressing over the vegetables.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c3"
+      },
+      {
+        "text": "Scatter olives + feta on top.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c4"
+      },
+      {
+        "text": "Serve at room temperature.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c5"
+      }
+    ],
+    "tags": [
+      "Lunch"
+    ],
+    "totalMinutes": 15
+  },
+  {
+    "id": "beef-tacos",
+    "title": "BEEF TACOS",
+    "description": "",
+    "servings": 4,
+    "sourceUrl": "https://github.com/levin-riegner/lr-rbm-demos/tree/a3de062530734fa5038d233590f97f9aa3de9f0c/cooking-hud",
+    "ingredients": [
+      "1 lb Ground beef",
+      "1 packet Taco seasoning",
+      "1/2 cup Water",
+      "8 Corn tortillas",
+      "1 cup Shredded cheese",
+      "1 Lime",
+      "1/4 cup Cilantro",
+      "1 Avocado",
+      "1 cup Salsa"
+    ],
+    "steps": [
+      {
+        "text": "Wedge 1 lime.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p1"
+      },
+      {
+        "text": "Roughly chop 1/4 cup cilantro.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p2"
+      },
+      {
+        "text": "Slice 1 avocado.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p3"
+      },
+      {
+        "text": "Heat a skillet over medium-high.",
+        "ingredients": [],
+        "timerSeconds": 120,
+        "timerLabel": "HEAT",
+        "phase": "cook",
+        "sourceStepId": "c1"
+      },
+      {
+        "text": "Brown the beef, breaking it apart.",
+        "ingredients": [],
+        "timerSeconds": 300,
+        "timerLabel": "BROWN",
+        "phase": "cook",
+        "sourceStepId": "c2"
+      },
+      {
+        "text": "Drain fat, add seasoning + water, simmer.",
+        "ingredients": [],
+        "timerSeconds": 180,
+        "timerLabel": "SIMMER",
+        "phase": "cook",
+        "sourceStepId": "c3"
+      },
+      {
+        "text": "Warm the tortillas in a dry pan.",
+        "ingredients": [],
+        "timerSeconds": 60,
+        "timerLabel": "WARM",
+        "phase": "cook",
+        "sourceStepId": "c4"
+      },
+      {
+        "text": "Fill tortillas with beef. Top with cheese.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c5"
+      },
+      {
+        "text": "Add salsa, avocado, cilantro, lime.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c6"
+      }
+    ],
+    "tags": [
+      "Weeknight"
+    ],
+    "totalMinutes": 25
+  },
+  {
+    "id": "banana-pancakes",
+    "title": "BANANA PANCAKES",
+    "description": "",
+    "servings": 2,
+    "sourceUrl": "https://github.com/levin-riegner/lr-rbm-demos/tree/a3de062530734fa5038d233590f97f9aa3de9f0c/cooking-hud",
+    "ingredients": [
+      "1 cup All-purpose flour",
+      "1 tbsp Sugar",
+      "1 tsp Baking powder",
+      "1/2 tsp Salt",
+      "1 cup Milk",
+      "1 Large egg",
+      "2 tbsp Butter, melted",
+      "2 Ripe bananas",
+      "To serve Maple syrup"
+    ],
+    "steps": [
+      {
+        "text": "Whisk 1 cup flour, 1 tbsp sugar, 1 tsp baking powder, 1/2 tsp salt.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p1"
+      },
+      {
+        "text": "Mash 1 banana. Slice the other.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p2"
+      },
+      {
+        "text": "Whisk 1 cup milk, 1 egg, and 2 tbsp melted butter.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p3"
+      },
+      {
+        "text": "Combine wet + dry. Fold in mashed banana.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c1"
+      },
+      {
+        "text": "Heat a nonstick pan over medium.",
+        "ingredients": [],
+        "timerSeconds": 90,
+        "timerLabel": "HEAT",
+        "phase": "cook",
+        "sourceStepId": "c2"
+      },
+      {
+        "text": "Pour 1/4 cup batter per pancake.",
+        "ingredients": [],
+        "timerSeconds": 120,
+        "timerLabel": "COOK",
+        "phase": "cook",
+        "sourceStepId": "c3"
+      },
+      {
+        "text": "Flip when bubbles form. Cook other side.",
+        "ingredients": [],
+        "timerSeconds": 90,
+        "timerLabel": "FLIP",
+        "phase": "cook",
+        "sourceStepId": "c4"
+      },
+      {
+        "text": "Plate. Top with sliced banana + maple syrup.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c5"
+      }
+    ],
+    "tags": [
+      "Breakfast"
+    ],
+    "totalMinutes": 20
+  },
+  {
+    "id": "cookies",
+    "title": "CHOCOLATE CHIP COOKIES",
+    "description": "",
+    "servings": 24,
+    "sourceUrl": "https://github.com/levin-riegner/lr-rbm-demos/tree/a3de062530734fa5038d233590f97f9aa3de9f0c/cooking-hud",
+    "ingredients": [
+      "2 1/4 cups All-purpose flour",
+      "1 tsp Baking soda",
+      "1 tsp Salt",
+      "1 cup Butter, softened",
+      "3/4 cup Brown sugar",
+      "3/4 cup White sugar",
+      "2 Large eggs",
+      "1 tsp Vanilla extract",
+      "2 cups Chocolate chips"
+    ],
+    "steps": [
+      {
+        "text": "Preheat oven to 375°F.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p1"
+      },
+      {
+        "text": "Whisk 2 1/4 cups flour, 1 tsp baking soda, 1 tsp salt in a bowl.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p2"
+      },
+      {
+        "text": "Bring 1 cup butter to room temperature.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p3"
+      },
+      {
+        "text": "Line baking sheets with parchment.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p4"
+      },
+      {
+        "text": "Beat butter + sugars until creamy.",
+        "ingredients": [],
+        "timerSeconds": 180,
+        "timerLabel": "BEAT",
+        "phase": "cook",
+        "sourceStepId": "c1"
+      },
+      {
+        "text": "Add eggs + vanilla, mix until smooth.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c2"
+      },
+      {
+        "text": "Stir in flour mix until just combined.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c3"
+      },
+      {
+        "text": "Fold in chocolate chips.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c4"
+      },
+      {
+        "text": "Drop rounded spoonfuls onto sheets.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c5"
+      },
+      {
+        "text": "Bake until edges are golden.",
+        "ingredients": [],
+        "timerSeconds": 600,
+        "timerLabel": "BAKE",
+        "phase": "cook",
+        "sourceStepId": "c6"
+      },
+      {
+        "text": "Cool on sheets for 2 minutes.",
+        "ingredients": [],
+        "timerSeconds": 120,
+        "timerLabel": "COOL",
+        "phase": "cook",
+        "sourceStepId": "c7"
+      },
+      {
+        "text": "Transfer to a wire rack to finish cooling.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c8"
+      }
+    ],
+    "tags": [
+      "Dessert"
+    ],
+    "totalMinutes": 30
+  },
+  {
+    "id": "radish-slaw",
+    "title": "SESAME RADISH SLAW",
+    "description": "",
+    "servings": 4,
+    "sourceUrl": "https://github.com/levin-riegner/lr-rbm-demos/tree/a3de062530734fa5038d233590f97f9aa3de9f0c/cooking-hud",
+    "ingredients": [
+      "1 bunch Radishes",
+      "1 Cucumber",
+      "2 tbsp Rice vinegar",
+      "1 tbsp Soy sauce",
+      "1 tsp Sesame oil",
+      "1 tsp Sugar",
+      "1 tbsp Sesame seeds, toasted",
+      "1 Scallion",
+      "1/4 tsp Chili flakes (optional)"
+    ],
+    "steps": [
+      {
+        "text": "Trim and slice 1 bunch radishes paper-thin.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p1"
+      },
+      {
+        "text": "Slice 1 cucumber thin into half-moons.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p2"
+      },
+      {
+        "text": "Thinly slice 1 scallion on a bias.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "prep",
+        "sourceStepId": "p3"
+      },
+      {
+        "text": "Whisk vinegar, soy, sesame oil, sugar in a bowl.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c1"
+      },
+      {
+        "text": "Combine radishes + cucumber in a wide bowl.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c2"
+      },
+      {
+        "text": "Pour dressing over, toss to coat.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c3"
+      },
+      {
+        "text": "Let sit 5 minutes so the slices soften.",
+        "ingredients": [],
+        "timerSeconds": 300,
+        "timerLabel": "REST",
+        "phase": "cook",
+        "sourceStepId": "c4"
+      },
+      {
+        "text": "Top with sesame seeds, scallion, chili flakes.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "",
+        "phase": "cook",
+        "sourceStepId": "c5"
+      }
+    ],
+    "tags": [
+      "Side"
+    ],
+    "totalMinutes": 15
+  }
+]

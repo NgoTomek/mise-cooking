@@ -1,0 +1,1359 @@
+[
+  {
+    "id": "fixture-noodle-bowl",
+    "title": "Noodle bowl",
+    "description": "Test fixture, not a recipe to cook. Have a strainer ready before the noodles go in.",
+    "servings": "2",
+    "sourceUrl": "https://example.com/original-test-recipe",
+    "tags": [
+      "Fixture"
+    ],
+    "totalMinutes": 15,
+    "flowVersion": 2,
+    "ingredients": [
+      "120 g dried noodles",
+      "2 handfuls shredded greens",
+      "2 tbsp soy sauce",
+      "1 tsp sesame oil",
+      "Salt, to taste"
+    ],
+    "steps": [
+      {
+        "text": "Warm 2 bowls with hot tap water.",
+        "ingredients": [
+          "2 bowls"
+        ],
+        "timerSeconds": null,
+        "timerLabel": "Warm the bowls",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/bowls.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "completionLabel": "Bowls warmed",
+        "checkpoint": "The bowls feel warm."
+      },
+      {
+        "text": "Bring a pot of salted water to the boil.",
+        "ingredients": [
+          "Salt, to taste"
+        ],
+        "timerSeconds": null,
+        "timerLabel": "Boil the water",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/water.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "background": true,
+        "dependsOn": [
+          0
+        ],
+        "startLabel": "Water on",
+        "runningLabel": "Water heating",
+        "completionLabel": "Water is boiling",
+        "checkpoint": "Large bubbles break the surface."
+      },
+      {
+        "text": "Stir the dressing in a small jug.",
+        "ingredients": [
+          "2 tbsp soy sauce",
+          "1 tsp sesame oil"
+        ],
+        "timerSeconds": null,
+        "timerLabel": "Mix the dressing",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/dressing.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          0
+        ],
+        "afterStart": [
+          1
+        ],
+        "completionLabel": "Dressing mixed",
+        "checkpoint": "The dressing looks even."
+      },
+      {
+        "text": "Shred the greens on a board.",
+        "ingredients": [
+          "2 handfuls shredded greens"
+        ],
+        "timerSeconds": null,
+        "timerLabel": "Shred the greens",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/greens.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          2
+        ],
+        "afterStart": [
+          1
+        ],
+        "completionLabel": "Greens ready",
+        "checkpoint": "The strips are about the same width."
+      },
+      {
+        "text": "Lower the noodles into the boiling water.",
+        "ingredients": [],
+        "timerSeconds": 45,
+        "timerLabel": "Cook the noodles",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/noodles.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "background": true,
+        "dependsOn": [
+          1,
+          3,
+          5
+        ],
+        "handoffTo": 6,
+        "startLabel": "Noodles in",
+        "runningLabel": "Noodles in the pot",
+        "completionLabel": "Ready for greens",
+        "checkpoint": "Noodles loosened; the greens go in next."
+      },
+      {
+        "text": "Stand a strainer in the sink next to the pot.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Set out the strainer",
+        "phase": "prep",
+        "dependsOn": [
+          3
+        ],
+        "completionLabel": "Strainer ready",
+        "checkpoint": "The strainer is within reach."
+      },
+      {
+        "text": "Push the greens under the water with the noodles.",
+        "ingredients": [
+          "2 handfuls shredded greens"
+        ],
+        "timerSeconds": 10,
+        "timerLabel": "Add the greens",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/greens-in.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "background": true,
+        "dependsOn": [
+          4,
+          5
+        ],
+        "handoffTo": 7,
+        "startLabel": "Greens in",
+        "runningLabel": "Greens in the pot",
+        "completionLabel": "Greens checked",
+        "checkpoint": "Greens bright and just soft."
+      },
+      {
+        "text": "Tip everything into the strainer and leave it to drip.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Drain the pot",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/drain.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          4,
+          5,
+          6
+        ],
+        "startLabel": "Pot drained",
+        "runningLabel": "Dripping",
+        "completionLabel": "Well drained",
+        "checkpoint": "No water runs from the strainer."
+      },
+      {
+        "text": "Share the noodles between the bowls.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Fill the bowls",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/fill.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          7
+        ],
+        "completionLabel": "Bowls filled",
+        "checkpoint": "Both bowls hold about the same."
+      },
+      {
+        "text": "Spoon the dressing over the noodles and turn them once.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Dress the noodles",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/dress.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          2,
+          8
+        ],
+        "completionLabel": "Noodles dressed",
+        "checkpoint": "Every strand looks glossy."
+      },
+      {
+        "text": "Carry the bowls to the table.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Serve",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/serve.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          9
+        ],
+        "completionLabel": "On the table",
+        "checkpoint": "Both bowls are on the table."
+      }
+    ]
+  },
+  {
+    "id": "fixture-overnight-buns",
+    "title": "Overnight buns",
+    "description": "Test fixture, not a recipe to cook. Requires a lined baking tray. Includes an overnight chill.",
+    "servings": "6",
+    "sourceUrl": "https://example.com/original-test-recipe",
+    "tags": [
+      "Fixture"
+    ],
+    "totalMinutes": 900,
+    "flowVersion": 2,
+    "ingredients": [
+      "500 g plain flour",
+      "1 egg",
+      "3 tbsp sugar",
+      "1 pinch salt"
+    ],
+    "steps": [
+      {
+        "text": "Weigh the flour into a wide bowl.",
+        "ingredients": [
+          "500 g plain flour"
+        ],
+        "timerSeconds": null,
+        "timerLabel": "Weigh the flour",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/flour.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "completionLabel": "Flour weighed",
+        "checkpoint": "The scale reads the full amount."
+      },
+      {
+        "text": "Bring the dough together with your hands.",
+        "ingredients": [
+          "1 egg",
+          "1 pinch salt"
+        ],
+        "timerSeconds": null,
+        "timerLabel": "Mix the dough",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/dough.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          0
+        ],
+        "completionLabel": "Dough mixed",
+        "checkpoint": "No dry flour is left."
+      },
+      {
+        "text": "Leave the dough under a cloth.",
+        "ingredients": [],
+        "timerSeconds": 900,
+        "timerLabel": "Rest the dough",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/rest.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "background": true,
+        "dependsOn": [
+          1
+        ],
+        "startLabel": "Dough covered",
+        "runningLabel": "Dough resting",
+        "completionLabel": "Dough rested",
+        "checkpoint": "The dough looks relaxed."
+      },
+      {
+        "text": "Stir the sugar glaze until smooth.",
+        "ingredients": [
+          "3 tbsp sugar"
+        ],
+        "timerSeconds": null,
+        "timerLabel": "Mix the glaze",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/glaze.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          1
+        ],
+        "afterStart": [
+          2
+        ],
+        "completionLabel": "Glaze mixed",
+        "checkpoint": "No lumps are left."
+      },
+      {
+        "text": "Cut the dough into six pieces.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Divide the dough",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/divide.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          2,
+          3
+        ],
+        "completionLabel": "Six pieces",
+        "checkpoint": "The pieces look about equal."
+      },
+      {
+        "text": "Space the pieces out on the lined tray.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Arrange the buns",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/arrange.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          4
+        ],
+        "completionLabel": "Buns arranged",
+        "checkpoint": "There is a gap around each bun."
+      },
+      {
+        "text": "Cover the tray and refrigerate overnight.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Refrigerate overnight",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/fridge.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          5
+        ],
+        "completionLabel": "Buns chilled",
+        "checkpoint": "The buns feel firm."
+      },
+      {
+        "text": "Set the oven to 200 °C.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Preheat",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/oven.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "background": true,
+        "dependsOn": [
+          6
+        ],
+        "startLabel": "Oven on",
+        "runningLabel": "Oven heating",
+        "completionLabel": "Oven at 200 °C",
+        "checkpoint": "The oven says it is hot."
+      },
+      {
+        "text": "Put the tray on the middle shelf.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Load the oven",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/load.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          7
+        ],
+        "completionLabel": "Tray in",
+        "checkpoint": "The door is closed."
+      },
+      {
+        "text": "Bake until the tops colour.",
+        "ingredients": [],
+        "timerSeconds": 420,
+        "timerLabel": "Bake the buns",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/bake.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "background": true,
+        "dependsOn": [
+          8
+        ],
+        "handoffTo": 10,
+        "startLabel": "Baking",
+        "runningLabel": "Buns baking",
+        "completionLabel": "Tops coloured",
+        "checkpoint": "The tops start to brown."
+      },
+      {
+        "text": "Turn the oven down and finish baking.",
+        "ingredients": [],
+        "timerSeconds": 300,
+        "timerLabel": "Lower the heat & finish",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/finish.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "background": true,
+        "dependsOn": [
+          9
+        ],
+        "startLabel": "Oven at 160 °C",
+        "runningLabel": "Buns finishing",
+        "completionLabel": "Buns baked",
+        "checkpoint": "A bun sounds hollow when tapped."
+      },
+      {
+        "text": "Wash the mixing bowl.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Wash the bowl",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/wash.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          8
+        ],
+        "afterStart": [
+          9
+        ],
+        "completionLabel": "Bowl washed",
+        "checkpoint": "The bowl is clean."
+      },
+      {
+        "text": "Clear a cooling rack.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Clear the rack",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/rack.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          11
+        ],
+        "completionLabel": "Rack ready",
+        "checkpoint": "The rack is empty."
+      },
+      {
+        "text": "Move the buns to the rack and serve.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Serve",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/serve-buns.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          10,
+          12
+        ],
+        "completionLabel": "Served",
+        "checkpoint": "All six buns are out."
+      }
+    ]
+  },
+  {
+    "id": "fixture-rice-pot",
+    "title": "Rice pot",
+    "description": "Test fixture, not a recipe to cook. Requires a rice cooker.",
+    "servings": "4",
+    "sourceUrl": "https://example.com/original-test-recipe",
+    "tags": [
+      "Fixture"
+    ],
+    "totalMinutes": 60,
+    "flowVersion": 2,
+    "ingredients": [
+      "450 g rice (2 1/2 cups)",
+      "540 g water",
+      "Oil, as needed"
+    ],
+    "steps": [
+      {
+        "text": "Rinse the rice until the water runs clear.",
+        "ingredients": [
+          "450 g rice (2 1/2 cups)"
+        ],
+        "timerSeconds": null,
+        "timerLabel": "Rinse the rice",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/rinse.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "completionLabel": "Rice rinsed",
+        "checkpoint": "The water looks clear."
+      },
+      {
+        "text": "Measure the water into a jug.",
+        "ingredients": [
+          "540 g water"
+        ],
+        "timerSeconds": null,
+        "timerLabel": "Measure the water",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/measure.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          0
+        ],
+        "completionLabel": "Water measured",
+        "checkpoint": "The jug is filled to the line."
+      },
+      {
+        "text": "Tip the rice into a sieve.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Set up the sieve",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/sieve.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          1
+        ],
+        "completionLabel": "Sieve filled",
+        "checkpoint": "The rice sits level."
+      },
+      {
+        "text": "Let the rice drain in the sieve.",
+        "ingredients": [],
+        "timerSeconds": 300,
+        "timerLabel": "Drain the rice",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/drain-rice.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          2
+        ],
+        "completionLabel": "Rice drained",
+        "checkpoint": "Drips have stopped."
+      },
+      {
+        "text": "Leave the rice in the measured water.",
+        "ingredients": [],
+        "timerSeconds": 1200,
+        "timerLabel": "Soak the rice",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/soak.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          3
+        ],
+        "completionLabel": "Soak done",
+        "checkpoint": "The grains turn white."
+      },
+      {
+        "text": "Close the rice cooker and start its cycle.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Cook the rice",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/cooker.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "background": true,
+        "dependsOn": [
+          4
+        ],
+        "startLabel": "Cooker on",
+        "runningLabel": "Rice cooking",
+        "completionLabel": "Cycle finished",
+        "checkpoint": "The cooker says it is done."
+      },
+      {
+        "text": "Leave the lid closed.",
+        "ingredients": [],
+        "timerSeconds": 600,
+        "timerLabel": "Let the rice stand",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/stand.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "background": true,
+        "dependsOn": [
+          5
+        ],
+        "startLabel": "Standing",
+        "runningLabel": "Rice standing",
+        "completionLabel": "Rice rested",
+        "checkpoint": "Steam has settled."
+      },
+      {
+        "text": "Wet the serving tub so the rice does not stick.",
+        "ingredients": [],
+        "timerSeconds": 120,
+        "timerLabel": "Wet the tub",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/tub.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          5
+        ],
+        "afterStart": [
+          6
+        ],
+        "completionLabel": "Tub ready",
+        "checkpoint": "The inside of the tub is damp."
+      },
+      {
+        "text": "Turn the rice out into the tub.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Turn out the rice",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/turn-out.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          6,
+          7
+        ],
+        "completionLabel": "Rice turned out",
+        "checkpoint": "The cooker is empty."
+      }
+    ]
+  },
+  {
+    "id": "fixture-lentil-soup",
+    "title": "Lentil soup",
+    "description": "Test fixture, not a recipe to cook.",
+    "servings": "4",
+    "sourceUrl": "https://example.com/original-test-recipe",
+    "tags": [
+      "Fixture"
+    ],
+    "totalMinutes": 25,
+    "flowVersion": 1,
+    "ingredients": [
+      "200 g red lentils",
+      "2 carrots, diced",
+      "1000 ml vegetable stock",
+      "Salt, to taste",
+      "1 tsp ground cumin"
+    ],
+    "steps": [
+      {
+        "text": "Rinse the lentils in a sieve.",
+        "ingredients": [
+          "200 g red lentils"
+        ],
+        "timerSeconds": null,
+        "timerLabel": "Rinse the lentils",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/lentils.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "completionLabel": "Lentils rinsed",
+        "checkpoint": "The water runs clear."
+      },
+      {
+        "text": "Soften the carrots in the pot.",
+        "ingredients": [
+          "2 carrots, diced"
+        ],
+        "timerSeconds": 120,
+        "timerLabel": "Soften the carrots",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/carrots.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "completionLabel": "Carrots softened",
+        "checkpoint": "A fork goes in easily."
+      },
+      {
+        "text": "Tip in the lentils, the stock and the cumin.",
+        "ingredients": [
+          "1000 ml vegetable stock",
+          "1 tsp ground cumin"
+        ],
+        "timerSeconds": null,
+        "timerLabel": "Add lentils & stock",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/stock.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "completionLabel": "Stock in",
+        "checkpoint": "The lentils are covered."
+      },
+      {
+        "text": "Let the soup simmer gently.",
+        "ingredients": [],
+        "timerSeconds": 600,
+        "timerLabel": "Soup simmering",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/simmer.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "completionLabel": "Soup simmered",
+        "checkpoint": "The lentils fall apart."
+      },
+      {
+        "text": "Blend half of the soup.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Blend half",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/blend.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "completionLabel": "Half blended",
+        "checkpoint": "The soup looks creamy."
+      },
+      {
+        "text": "Ladle the soup into bowls.",
+        "ingredients": [
+          "Salt, to taste"
+        ],
+        "timerSeconds": null,
+        "timerLabel": "Serve",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/serve-soup.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "completionLabel": "Served",
+        "checkpoint": "Everyone has a bowl."
+      }
+    ]
+  },
+  {
+    "id": "fixture-tray-bake",
+    "title": "Squash tray bake",
+    "description": "Test fixture, not a recipe to cook.",
+    "servings": "4",
+    "sourceUrl": "https://example.com/original-test-recipe",
+    "tags": [
+      "Fixture"
+    ],
+    "totalMinutes": 60,
+    "flowVersion": 2,
+    "ingredients": [
+      "1000 g squash",
+      "200 g green beans",
+      "2 tbsp olive oil",
+      "Salt, to taste"
+    ],
+    "steps": [
+      {
+        "text": "Wash the squash under the tap.",
+        "ingredients": [
+          "1000 g squash"
+        ],
+        "timerSeconds": null,
+        "timerLabel": "Wash the squash",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/wash-squash.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "completionLabel": "Squash washed",
+        "checkpoint": "No soil is left."
+      },
+      {
+        "text": "Rub salt over the squash.",
+        "ingredients": [
+          "Salt, to taste"
+        ],
+        "timerSeconds": null,
+        "timerLabel": "Salt the squash",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/salt-squash.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          0
+        ],
+        "completionLabel": "Squash salted",
+        "checkpoint": "Salt covers the surface."
+      },
+      {
+        "text": "Leave the squash on a rack.",
+        "ingredients": [],
+        "timerSeconds": 900,
+        "timerLabel": "Rest the squash",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/rest-squash.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "background": true,
+        "dependsOn": [
+          1
+        ],
+        "startLabel": "On the rack",
+        "runningLabel": "Squash resting",
+        "completionLabel": "Squash rested",
+        "checkpoint": "Beads of water have formed."
+      },
+      {
+        "text": "Whisk the oil with a splash of water.",
+        "ingredients": [
+          "2 tbsp olive oil"
+        ],
+        "timerSeconds": null,
+        "timerLabel": "Mix the dressing",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/squash-dressing.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          1
+        ],
+        "afterStart": [
+          2
+        ],
+        "completionLabel": "Dressing mixed",
+        "checkpoint": "The dressing looks even."
+      },
+      {
+        "text": "Cut the squash into wedges.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Cut the squash",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/cut-squash.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          2,
+          3
+        ],
+        "completionLabel": "Squash cut",
+        "checkpoint": "The wedges are about the same size."
+      },
+      {
+        "text": "Lay the wedges on the tray.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Fill the tray",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/fill-tray.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          4
+        ],
+        "completionLabel": "Tray filled",
+        "checkpoint": "The wedges sit in one layer."
+      },
+      {
+        "text": "Cover the tray with foil.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Cover the tray",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/cover-tray.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          5
+        ],
+        "completionLabel": "Tray covered",
+        "checkpoint": "The edges are sealed."
+      },
+      {
+        "text": "Set the oven to 180 °C.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Preheat",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/bake-oven.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "background": true,
+        "dependsOn": [
+          6
+        ],
+        "startLabel": "Oven on",
+        "runningLabel": "Oven heating",
+        "completionLabel": "Oven at 180 °C",
+        "checkpoint": "The oven says it is hot."
+      },
+      {
+        "text": "Take the foil off.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Uncover the tray",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/uncover.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          6
+        ],
+        "afterStart": [
+          7
+        ],
+        "completionLabel": "Tray uncovered",
+        "checkpoint": "All the foil is gone."
+      },
+      {
+        "text": "Bring a pot of water to the boil for the beans.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Boil the water",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/bean-water.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "background": true,
+        "afterStart": [
+          13
+        ],
+        "startLabel": "Water on",
+        "runningLabel": "Water heating",
+        "completionLabel": "Water boiling",
+        "checkpoint": "Large bubbles break the surface."
+      },
+      {
+        "text": "Cook the beans in the boiling water.",
+        "ingredients": [
+          "200 g green beans"
+        ],
+        "timerSeconds": 30,
+        "timerLabel": "Blanch the beans",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/beans.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          9
+        ],
+        "completionLabel": "Beans blanched",
+        "checkpoint": "The beans turn bright green."
+      },
+      {
+        "text": "Tip the beans into a colander.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Drain the beans",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/drain-beans.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          10
+        ],
+        "completionLabel": "Beans drained",
+        "checkpoint": "No water runs from the colander."
+      },
+      {
+        "text": "Put the tray on the middle shelf.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Load the oven",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/load-tray.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          7,
+          8
+        ],
+        "completionLabel": "Tray in",
+        "checkpoint": "The door is closed."
+      },
+      {
+        "text": "Roast until the edges colour.",
+        "ingredients": [],
+        "timerSeconds": 420,
+        "timerLabel": "Roast the squash",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/roast-squash.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "background": true,
+        "dependsOn": [
+          12
+        ],
+        "handoffTo": 14,
+        "runningLabel": "Squash roasting",
+        "completionLabel": "Ready for 220 °C",
+        "checkpoint": "The edges start to brown."
+      },
+      {
+        "text": "Turn the oven up and finish roasting.",
+        "ingredients": [],
+        "timerSeconds": 300,
+        "timerLabel": "Raise the heat & finish",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/finish-squash.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "background": true,
+        "dependsOn": [
+          13
+        ],
+        "startLabel": "Oven at 220 °C",
+        "runningLabel": "Squash finishing",
+        "completionLabel": "Squash cooked",
+        "checkpoint": "A knife slides in easily."
+      },
+      {
+        "text": "Share the squash and beans between plates.",
+        "ingredients": [],
+        "timerSeconds": null,
+        "timerLabel": "Serve",
+        "phase": "cook",
+        "video": {
+          "url": "https://media.example/clips/serve-squash.mp4",
+          "sourceUrl": "https://example.com/original-test-recipe",
+          "posterUrl": null,
+          "credit": "Test fixture",
+          "caption": "",
+          "startSeconds": 0,
+          "endSeconds": null
+        },
+        "dependsOn": [
+          14,
+          11
+        ],
+        "completionLabel": "Plated",
+        "checkpoint": "Every plate has both."
+      }
+    ]
+  }
+]

@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17231f"><meta name="description" content="Your recipes, a clear next step, and a little more calm in the kitchen."><title>Mise — Your kitchen</title>
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="/styles.css"><link rel="stylesheet" href="/parallel.css"><link rel="stylesheet" href="/kitchen.css"><link rel="stylesheet" href="/video-surface.css"><link rel="stylesheet" href="/dashboard.css"><link rel="stylesheet" href="/glasses-connect.css"><link rel="stylesheet" href="/pairing.css">
+</head>
+<body class="kitchen">
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <div class="kitchen-scene" aria-hidden="true"></div>
+  <header class="topbar"><a class="brand" href="/" data-action="dashboard-home" aria-label="Mise home">mise</a><nav aria-label="Kitchen"><button class="button quiet kitchen-home" data-action="dashboard-home">Recipes</button><button class="button quiet" data-action="review-practice-feedback">Feedback</button><button class="button quiet" data-action="pair-glasses" data-pairing-control aria-label="Pair glasses" hidden>Pair<span class="pair-label-rest"> glasses</span></button><button class="button outline connect-header" data-action="preview-glasses" aria-label="Glasses preview"><span class="nav-full">Glasses preview</span><span class="nav-short" aria-hidden="true">Preview</span></button><button id="add-recipe" hidden>＋ Add recipe</button></nav></header>
+  <div id="connection" class="connection" role="status">Opening your kitchen…</div>
+  <div class="workspace"><aside class="library"><div class="section-heading"><h2>Your recipes</h2><span id="recipe-count"></span></div><div id="recipe-list"></div><div class="library-footer">Pick something good.<br>We’ll keep your place.</div></aside><main id="main" tabindex="-1"><div class="loading">Getting your recipes ready…</div></main></div>
+  <dialog id="modal" aria-labelledby="modal-title"><div class="dialog-heading"><h2 id="modal-title"></h2><button id="close-modal" class="button quiet" aria-label="Close">Close</button></div><div id="modal-content"></div></dialog>
+  <div id="toast" role="status" aria-live="polite" hidden></div>
+  <script type="module" src="/app.js"></script>
+</body></html>
